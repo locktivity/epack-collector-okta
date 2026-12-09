@@ -9,7 +9,7 @@ stream: myorg/okta-posture
 
 collectors:
   okta:
-    source: locktivity/epack-collector-okta@^0.2
+    source: locktivity/epack-collector-okta@^0.5
     config:
       org_domain: company.okta.com
       client_id: 0oa1234567890abcdef
@@ -35,7 +35,7 @@ stream: myorg/okta-posture
 
 collectors:
   okta:
-    source: locktivity/epack-collector-okta@^0.2
+    source: locktivity/epack-collector-okta@^0.5
     config:
       org_domain: company.okta.com
     secrets:
@@ -149,7 +149,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: evidence-pack
-          path: "*.pack"
+          path: packs/*.epack
 ```
 
 Store the Okta private key as a repository secret named `OKTA_PRIVATE_KEY`.
@@ -163,7 +163,7 @@ stream: mycompany/identity-posture
 
 collectors:
   okta-prod:
-    source: locktivity/epack-collector-okta@^0.2
+    source: locktivity/epack-collector-okta@^0.5
     config:
       org_domain: company.okta.com
       client_id: 0oa1234567890abcdef
@@ -172,7 +172,7 @@ collectors:
       - OKTA_PROD_PRIVATE_KEY
 
   okta-preview:
-    source: locktivity/epack-collector-okta@^0.2
+    source: locktivity/epack-collector-okta@^0.5
     config:
       org_domain: company.oktapreview.com
       client_id: 0oa0987654321fedcba
