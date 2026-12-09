@@ -20,15 +20,18 @@ Set the level in your epack.yaml under the collector's `config` block:
 ```yaml
 collectors:
   okta:
-    source: locktivity/epack-collector-okta@^0.2
-    level: audit
+    source: locktivity/epack-collector-okta@^0.5
     config:
+      level: audit
       org_domain: company.okta.com
       client_id: 0oa1234567890abcdef
       key_id: abc123xyz
     secrets:
       - OKTA_PRIVATE_KEY
 ```
+
+`level` goes under `config`. epack ignores a `level` written beside `source`
+without an error, and the collector then runs at `trust`.
 
 Default is `trust` when the key is absent or empty. Unrecognized values (typos,
 future levels we don't know about) downgrade to `trust` with a stderr warning;
@@ -84,9 +87,10 @@ warning names the user's ID and gives the error as Okta returned it.
 - **trust**: managed-device-required flags + coverage % with the counts of users and admins a managed device requirement covers, device-assurance-policy count.
 - **audit**: `policies[]` per-device-assurance-policy summary (name, platform, status, min OS version, disk-encryption / screen-lock / jailbreak requirement flags).
 
-The surfaces below are **not collected at trust** — they first appear at
-`audit`. Their OAuth scopes are likewise only requested at `audit` and above, so
-a trust run stays minimal.
+The surfaces below are **not collected at trust**. They first appear at
+`audit`, and so do their OAuth scopes, with one exception: `okta.groups.read`.
+A trust run requests it too, because it reads the members of the groups that
+sign-on policies apply to, to count the people those policies cover.
 
 ### Groups (`groups`)
 

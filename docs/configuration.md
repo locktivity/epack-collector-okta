@@ -75,7 +75,7 @@ surface.
 ```yaml
 collectors:
   okta:
-    source: locktivity/epack-collector-okta@^0.2
+    source: locktivity/epack-collector-okta@^0.5
     config:
       org_domain: your-org.okta.com
       client_id: 0oa1234567890abcdef   # From app settings
@@ -110,7 +110,7 @@ API tokens are simpler to set up but less secure:
 ```yaml
 collectors:
   okta:
-    source: locktivity/epack-collector-okta@^0.2
+    source: locktivity/epack-collector-okta@^0.5
     config:
       org_domain: your-org.okta.com
     secrets:
