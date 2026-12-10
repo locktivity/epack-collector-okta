@@ -556,6 +556,9 @@ func (s *oktaSim) policies() {
 					simulate.Set(rule, "actions/enroll/self", r.Enroll)
 				} else {
 					simulate.Set(rule, "actions/selfServicePasswordReset/access", r.Reset)
+					if r.Reset == "ALLOW" {
+						simulate.Set(rule, "actions/selfServicePasswordReset/requirement", map[string]any{"primary": map[string]any{"methods": []any{"email"}}, "stepUp": map[string]any{"required": false}})
+					}
 					simulate.Set(rule, "actions/selfServiceUnlock/access", r.Unlock)
 				}
 				rules = append(rules, rule)
