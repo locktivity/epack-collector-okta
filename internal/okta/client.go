@@ -418,8 +418,11 @@ func (c *Client) FetchUserGroupIDs(ctx context.Context, userID string) ([]string
 // app with no features an empty list.
 func (c *Client) FetchApplications(ctx context.Context, callback func([]Application) error) error {
 	check := listCheck[Application]{item: func(a Application) string {
-		if a.Status == "" || a.SignOnMode == "" || a.Features == nil {
-			return "lists an app with no status, signOnMode, or features"
+		if a.Label == "" || a.Status == "" || a.SignOnMode == "" || a.Features == nil {
+			return "lists an app with no label, status, signOnMode, or features"
+		}
+		if a.Credentials.OAuthClient != nil && a.Credentials.OAuthClient.ClientID != "" && len(a.Settings.OAuthClient.GrantTypes) == 0 {
+			return "lists an OpenID Connect app with a client ID and no grant types"
 		}
 		return ""
 	}}
@@ -618,23 +621,33 @@ func StatusCodeOf(err error) int {
 }
 
 // ListGroups fetches all groups with pagination, expanding member-count
-// stats. A group with no type fails the read. So does an empty list, with
+// stats. A group with no type fails the read. A group with no member
+// statistics sets its StatsErr, which names this call, so only its member
+// count is left out. So does an empty list, with
 // permission_denied: every org has the built-in Everyone group, and Okta
 // doesn't list it for a group admin, so the admin the collector signs in as
 // can't see the groups.
 // https://developer.okta.com/docs/api/openapi/okta-management/management/tags/group/other/listgroups
 func (c *Client) ListGroups(ctx context.Context, callback func([]Group) error) error {
-	check := listCheck[Group]{
-		none:     "lists no groups, and every org has the Everyone group, which Okta doesn't list for a group admin",
-		noneCode: componentsdk.CodePermissionDenied,
-		item: func(g Group) string {
+	const op = "okta.groups.list"
+	var last *http.Response
+	listed := 0
+	err := listResponses(ctx, c, op, fmt.Sprintf("/api/v1/groups?expand=stats&limit=%d", paginationLimit), func(resp *http.Response, page []Group) error {
+		for i, g := range page {
 			if g.Type == "" {
-				return "lists a group with no type"
+				return invalidResponse(resp, op, "lists a group with no type")
 			}
-			return ""
-		},
+			if g.Embedded == nil || g.Embedded.Stats == nil || g.Embedded.Stats.UsersCount == nil {
+				page[i].StatsErr = invalidResponse(resp, op, "lists a group with no member statistics")
+			}
+		}
+		last, listed = resp, listed+len(page)
+		return callback(page)
+	})
+	if err == nil && listed == 0 {
+		return responseProblem(last, componentsdk.CodePermissionDenied, op, "lists no groups, and every org has the Everyone group, which Okta doesn't list for a group admin")
 	}
-	return listPages(ctx, c, "okta.groups.list", fmt.Sprintf("/api/v1/groups?expand=stats&limit=%d", paginationLimit), check, callback)
+	return err
 }
 
 // ListAuthenticators fetches the org-level authenticator catalog. An

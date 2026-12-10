@@ -292,8 +292,8 @@ func TestFetchUserRoleAssignments(t *testing.T) {
 
 func TestFetchApplications(t *testing.T) {
 	apps := []Application{
-		{ID: "app1", SignOnMode: "SAML_2_0", Status: "ACTIVE", Features: []string{}},
-		{ID: "app2", SignOnMode: "OPENID_CONNECT", Status: "ACTIVE", Features: []string{"PUSH_NEW_USERS"}},
+		{ID: "app1", Label: "Example SAML app", SignOnMode: "SAML_2_0", Status: "ACTIVE", Features: []string{}},
+		{ID: "app2", Label: "Example OIDC app", SignOnMode: "OPENID_CONNECT", Status: "ACTIVE", Features: []string{"PUSH_NEW_USERS"}},
 	}
 
 	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {

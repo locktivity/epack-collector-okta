@@ -97,17 +97,18 @@ type RoleAssignedUsersResponse struct {
 
 // Application represents an Okta application.
 type Application struct {
-	ID          string        `json:"id"`
-	Name        string        `json:"name"`
-	Label       string        `json:"label"`
-	Status      string        `json:"status"`     // ACTIVE, INACTIVE
-	SignOnMode  string        `json:"signOnMode"` // SAML_2_0, OPENID_CONNECT, WS_FEDERATION, BROWSER_PLUGIN, etc.
-	Created     time.Time     `json:"created"`
-	LastUpdated time.Time     `json:"lastUpdated"`
-	Features    []string      `json:"features"` // PUSH_NEW_USERS, PUSH_USER_DEACTIVATION, etc.
-	Visibility  AppVisibility `json:"visibility"`
-	Settings    AppSettings   `json:"settings"`
-	Links       AppLinks      `json:"_links,omitzero"`
+	ID          string         `json:"id"`
+	Name        string         `json:"name"`
+	Label       string         `json:"label"`
+	Status      string         `json:"status"`     // ACTIVE, INACTIVE
+	SignOnMode  string         `json:"signOnMode"` // SAML_2_0, OPENID_CONNECT, WS_FEDERATION, BROWSER_PLUGIN, etc.
+	Created     time.Time      `json:"created"`
+	LastUpdated time.Time      `json:"lastUpdated"`
+	Features    []string       `json:"features"` // PUSH_NEW_USERS, PUSH_USER_DEACTIVATION, etc.
+	Visibility  AppVisibility  `json:"visibility"`
+	Settings    AppSettings    `json:"settings"`
+	Credentials AppCredentials `json:"credentials"`
+	Links       AppLinks       `json:"_links,omitzero"`
 }
 
 // AppLinks contains the app links the collector reads.
@@ -127,9 +128,19 @@ type AppSettings struct {
 	OAuthClient AppOAuthClient `json:"oauthClient"`
 }
 
-// AppOAuthClient contains an OpenID Connect app's client settings.
+// AppOAuthClient contains an OpenID Connect app's client settings. Okta's
+// own apps send none.
 type AppOAuthClient struct {
 	GrantTypes []string `json:"grant_types"` // authorization_code, client_credentials, etc.
+}
+
+// AppCredentials contains the app credentials the collector reads.
+type AppCredentials struct {
+	// OAuthClient is set for an OpenID Connect app made in the org, which
+	// is the kind that sends client settings.
+	OAuthClient *struct {
+		ClientID string `json:"client_id"`
+	} `json:"oauthClient"`
 }
 
 // AppVisibility contains application visibility settings.
@@ -464,13 +475,19 @@ type Group struct {
 	Profile  GroupProfile   `json:"profile"`
 	Type     string         `json:"type"` // OKTA_GROUP, APP_GROUP, BUILT_IN, IDP_GROUP
 	Embedded *GroupEmbedded `json:"_embedded,omitempty"`
+	// StatsErr is why the group's member count is unknown: the list sent no
+	// member statistics for it.
+	StatsErr error `json:"-"`
 }
 
 // GroupEmbedded holds expanded group data (member count via ?expand=stats).
 type GroupEmbedded struct {
-	Stats *struct {
-		UsersCount int `json:"usersCount"`
-	} `json:"stats,omitempty"`
+	Stats *GroupStats `json:"stats,omitempty"`
+}
+
+// GroupStats holds the statistics ?expand=stats adds to a group.
+type GroupStats struct {
+	UsersCount *int `json:"usersCount"`
 }
 
 // GroupProfile contains group profile information.

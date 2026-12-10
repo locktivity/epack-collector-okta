@@ -20,6 +20,7 @@ func Spec(version, commit string) componentsdk.CollectorSpec {
 		Timeout:  30 * time.Minute,
 		Schemas:  schema.Schemas(),
 		TraceMap: schema.TraceMap,
+		Levels:   schema.Levels,
 		Writes:   []string{idpPostureSchema},
 	}
 }

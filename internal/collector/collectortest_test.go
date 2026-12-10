@@ -50,9 +50,29 @@ var kitSemantics = []collectortest.Semantic{{
 	Expect:    map[string]map[string]any{detailedPath: {"/privileged_access/custom_roles": nil}},
 }}
 
-// kitIgnore keeps the diagnostics warnings readers parse out of the value
-// comparison: a fault adds a warning by design.
-var kitIgnore = map[string][]string{detailedPath: {"/diagnostics"}}
+// kitWaiverExpires is when the suites' waivers lapse, so each reason is
+// read again within the year the kit allows.
+const kitWaiverExpires = "2027-12-09"
+
+// kitWaivers keeps the diagnostics warnings out of the value comparison and
+// marks the sign-in call as one whose answer changes no value.
+func kitWaivers(signIn string) []collectortest.Waiver {
+	return []collectortest.Waiver{
+		{
+			Check:   collectortest.WaiveIgnore,
+			Subject: detailedPath + " /diagnostics",
+			Reason:  "Readers parse the diagnostics warnings, and a fault adds one by design, so the value comparison leaves them out.",
+			Expires: kitWaiverExpires,
+		},
+		kitInsensitive(signIn, "This call is the sign-in. Its answer decides only whether the run starts and which token later calls send, so no value in the artifacts changes with it. The rejected sign-in scenarios check that a refusal fails the run with auth_failed."),
+	}
+}
+
+// kitInsensitive marks an operation whose answers change no value in a
+// suite's runs.
+func kitInsensitive(op, reason string) collectortest.Waiver {
+	return collectortest.Waiver{Check: collectortest.WaiveInsensitive, Subject: op, Reason: reason, Expires: kitWaiverExpires}
+}
 
 // kitResultPath is where the kit's runs write their collector result.
 const kitResultPath = "artifacts/okta.collector-result.json"
@@ -293,7 +313,6 @@ func TestCollectorKit(t *testing.T) {
 		Config:      kitTokenConfig(),
 		Secrets:     map[string]string{"OKTA_API_TOKEN": kitAPIToken},
 		Clock:       kitNow,
-		FieldFaults: true,
 		Populations: kitPopulations,
 		Omissions:   kitOmissions,
 		Scenarios: []collectortest.Scenario{
@@ -319,9 +338,8 @@ func TestCollectorKit(t *testing.T) {
 		},
 		Required:      []string{"okta.users.me.get"},
 		Semantics:     kitSemantics,
-		Ignore:        kitIgnore,
 		Operations:    append([]string{"okta.users.me.get"}, kitSurfaceOperations...),
-		Insensitive:   []string{"okta.users.me.get"},
+		Waivers:       kitWaivers("okta.users.me.get"),
 		GapOperations: true,
 	})
 }
@@ -334,7 +352,6 @@ func TestCollectorKitOAuth(t *testing.T) {
 		Config:      kitOAuthConfig(),
 		Secrets:     map[string]string{"OKTA_PRIVATE_KEY": kitPrivateKey()},
 		Clock:       kitNow,
-		FieldFaults: true,
 		Populations: kitOAuthPopulations,
 		Omissions:   kitOmissions,
 		Scenarios: append([]collectortest.Scenario{
@@ -378,9 +395,8 @@ func TestCollectorKitOAuth(t *testing.T) {
 		}, kitRecordings(t, "okta")...),
 		Required:      []string{"okta.token.create"},
 		Semantics:     kitSemantics,
-		Ignore:        kitIgnore,
 		Operations:    append([]string{"okta.token.create"}, kitSurfaceOperations...),
-		Insensitive:   []string{"okta.token.create"},
+		Waivers:       kitWaivers("okta.token.create"),
 		GapOperations: true,
 	})
 }

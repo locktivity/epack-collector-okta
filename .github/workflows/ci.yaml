@@ -12,10 +12,13 @@ permissions:
 
 jobs:
   collector:
-    uses: locktivity/epack/.github/workflows/collector-ci.yaml@0230915f198796725c1468b8e41694de14f168df # v0.12.2
+    uses: locktivity/epack/.github/workflows/collector-ci.yaml@9744fef6752b28e7064edb1231243367192138f0 # v0.14.1
     with:
       name: okta
       profile-url: ${{ vars.EVIDENCE_PROFILE_URL }}
       conformance-secrets: OKTA_API_TOKEN OKTA_PRIVATE_KEY
+      # The collectortest suites take about eight minutes under the race
+      # detector, near Go's ten. TEST_TIMEOUT in the Makefile matches.
+      test-timeout: 20m
       checks: |
         ./scripts/check-forbidden-data.sh

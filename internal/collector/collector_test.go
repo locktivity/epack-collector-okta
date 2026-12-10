@@ -3,8 +3,10 @@ package collector
 import (
 	"context"
 	"encoding/json"
+	"errors"
 	"fmt"
 	"reflect"
+	"slices"
 	"strconv"
 	"strings"
 	"testing"
@@ -162,11 +164,18 @@ func (m *mockOktaClient) ListRolePermissions(ctx context.Context, roleID string)
 	return m.rolePermissions[roleID], nil
 }
 
+// ListGroups marks a group with no member statistics as okta.Client does.
 func (m *mockOktaClient) ListGroups(ctx context.Context, callback func([]okta.Group) error) error {
 	if m.groupsErr != nil {
 		return m.groupsErr
 	}
-	return callback(m.groups)
+	groups := slices.Clone(m.groups)
+	for i, g := range groups {
+		if g.Embedded == nil || g.Embedded.Stats == nil || g.Embedded.Stats.UsersCount == nil {
+			groups[i].StatsErr = componentsdk.CodeError(componentsdk.CodeInvalidResponse, errors.New("the response to okta.groups.list lists a group with no member statistics"))
+		}
+	}
+	return callback(groups)
 }
 
 func (m *mockOktaClient) ListAuthenticators(ctx context.Context) ([]okta.Authenticator, error) {

@@ -344,29 +344,49 @@ func TestSimulatedOrgsKit(t *testing.T) {
 		})
 	}
 	collectortest.Run(t, collectortest.Suite{
-		Name:       "okta-simulated",
-		Spec:       Spec("test", "collectortest"),
-		Run:        Run,
-		Config:     simConfig(),
-		Secrets:    map[string]string{"OKTA_PRIVATE_KEY": kitPrivateKey()},
-		Clock:      kitNow,
-		Scenarios:  scenarios,
-		Required:   []string{"okta.token.create"},
-		Semantics:  kitSemantics,
-		Ignore:     kitIgnore,
-		Operations: append([]string{"okta.token.create"}, simAuditOperations()...),
-		// The baseline has no custom admin roles, so the custom role list
-		// changes nothing there. The custom admin role scenario reads one.
-		// At the audit level the collector reads only strings from the org,
-		// which the sensitivity check doesn't change.
-		Insensitive:   []string{"okta.token.create", "okta.iam.roles.list", "okta.org.get"},
+		Name:        "okta-simulated",
+		Spec:        Spec("test", "collectortest"),
+		Run:         Run,
+		Config:      simConfig(),
+		Secrets:     map[string]string{"OKTA_PRIVATE_KEY": kitPrivateKey()},
+		Clock:       kitNow,
+		Populations: simPopulations,
+		Omissions:   simOmissions,
+		Scenarios:   scenarios,
+		Required:    []string{"okta.token.create"},
+		Semantics:   kitSemantics,
+		Operations:  append([]string{"okta.token.create"}, simAuditOperations()...),
+		Waivers: append(kitWaivers("okta.token.create"),
+			kitInsensitive("okta.iam.roles.list", "The baseline org has no custom admin roles, so the custom role list changes nothing there. The custom admin role scenario reads one."),
+			kitInsensitive("okta.org.get", "At the audit level the collector reads only strings from the org settings, which the sensitivity check does not change."),
+			collectortest.Waiver{
+				Check:   "redaction",
+				Reason:  "Okta's IDs are 20 characters, so a failed per-user call's path in a gap's detail, such as /api/v1/users/<id>/roles, is a run of 40 that redaction hides, in a real run too.",
+				Expires: kitWaiverExpires,
+			},
+		),
 		GapOperations: true,
-		// Okta's IDs are 20 characters, so a failed per-user call's path in
-		// a gap's detail, such as /api/v1/users/<id>/roles, is a run of 40
-		// that redaction hides, in a real run too.
-		SkipChecks: []string{"redaction"},
 	})
 }
+
+// simReads are the calls whose answers the simulated orgs fill in, so the
+// suite declares only the kit's populations and omissions on them.
+var simReads = []string{"okta.apps.list", "okta.users.list", "okta.users.factors.list", "okta.groups.users.list", "okta.zones.list"}
+
+// simPopulations are the kit's populations on simReads, and the zones'
+// proxies, which the simulated orgs fill in and the kit's tenants don't.
+var simPopulations = append(slices.DeleteFunc(slices.Clone(kitOAuthPopulations), func(p collectortest.Population) bool {
+	return !slices.Contains(simReads, p.Operation)
+}), collectortest.Population{Operation: "okta.zones.list", List: "/*/proxies", Reason: "A zone with no proxies has none; the sandbox recording's zones without proxies send them as null."})
+
+// simOmissions are the kit's omissions on simReads, the zones' proxies, and
+// the app sign-in policy link.
+var simOmissions = append(slices.DeleteFunc(slices.Clone(kitOmissions), func(o collectortest.Omission) bool {
+	return !slices.Contains(simReads, o.Operation)
+}),
+	collectortest.Omission{Operation: "okta.zones.list", Field: "/*/proxies", Reason: "A zone with no proxies sends them as null; the sandbox recording sends null for four of its five zones."},
+	collectortest.Omission{Operation: "okta.apps.list", Field: "/*/_links/accessPolicy/href", Reason: "Only an Identity Engine org assigns apps a sign-in policy and links it as accessPolicy, so a Classic Engine org's apps send no link, and the collector reads the org's sign-on policies alone. The sandbox recording, from an Identity Engine org, links one on every app."},
+)
 
 // simAuditOperations are the calls a run at the audit level makes. The
 // users' groups and the org's contacts are read at the internal level only.
