@@ -61,27 +61,26 @@ func simHarness(t testing.TB, standing simulate.Differences) simulate.Harness {
 // with why. Each comes from a setting the scenarios or the matrix invent
 // that the sandbox doesn't have.
 var simUnrecorded = map[string]string{
-	"okta.api_tokens.list: unrecorded status 403":                                     "the sandbox's collector app is a Super Administrator, so nothing refuses it; the body is the kit's E0000006 refusal",
-	"okta.iam.assignees.list: unrecorded status 403":                                  "the sandbox's collector app is a Super Administrator, so nothing refuses it; the body is the kit's E0000006 refusal",
-	"okta.apps.list []._links.accessPolicy: missing field":                            "the sandbox is an Identity Engine org, where every app has an app sign-in policy; the scenario and the matrix with none stand for a Classic Engine org",
-	"okta.iam.roles.permissions.list: unrecorded operation":                           "the sandbox has no custom admin role, and the collector skips the permissions of Okta's Workflows Administrator",
-	"okta.users.roles.list [].role: unrecorded field":                                 "the sandbox has no custom admin role, whose assignment names the role's ID in role",
-	"okta.policies.rules.list [].conditions.device: unrecorded field":                 "Identity Engine global session rules have no device condition; the matrix's managed-device rule stands for a Classic Engine sign-on rule",
-	"okta.policies.rules.list [].conditions.people.groups: unrecorded field":          "the sandbox's sign-on rules exclude no group",
-	"okta.policies.rules.list [].conditions.people.users.exclude[]: unrecorded field": "the sandbox's sign-on rules exclude no user, so the recording holds only empty lists",
-	"okta.iam.assignees.list _links: unrecorded field":                                "the sandbox's admins fit one page, so the recording holds no next page's link, which Okta's API reference puts in _links.next.href",
-	"okta.iam.roles.list _links.next: unrecorded field":                               "the sandbox's roles fit one page, so the recording holds no next page's link, which Okta's API reference puts in _links.next.href",
-	"okta.policies.list [].conditions: type":                                          simRoutingUnrecorded,
-	"okta.policies.rules.list [].actions.idp: unrecorded field":                       simRoutingUnrecorded,
-	"okta.policies.rules.list [].conditions.people: missing field":                    simRoutingUnrecorded + "; a routing rule has no people condition",
-	"okta.policies.rules.list [].conditions.userIdentifier: unrecorded field":         simRoutingUnrecorded,
-	"okta.policies.rules.list [].conditions.network.include: unrecorded field":        simRoutingUnrecorded + "; the sandbox's sign-on rules name no zone",
-	"okta.idps.list []: unrecorded field":                                             "the sandbox has no identity provider; each follows the SAML 2.0 provider in Okta's API reference (SamlIdPResponse)",
+	"okta.api_tokens.list: unrecorded status 403":                                        "the sandbox's collector app is a Super Administrator, so nothing refuses it; the body is the kit's E0000006 refusal",
+	"okta.iam.assignees.list: unrecorded status 403":                                     "the sandbox's collector app is a Super Administrator, so nothing refuses it; the body is the kit's E0000006 refusal",
+	"okta.apps.list []._links.accessPolicy: missing field":                               "the sandbox is an Identity Engine org, where every app has an app sign-in policy; the scenario and the matrix with none stand for a Classic Engine org",
+	"okta.iam.roles.permissions.list: unrecorded operation":                              "the sandbox has no custom admin role, and the collector skips the permissions of Okta's Workflows Administrator",
+	"okta.users.roles.list [].role: unrecorded field":                                    "the sandbox has no custom admin role, whose assignment names the role's ID in role",
+	"okta.policies.rules.list [].conditions.device: unrecorded field":                    "Identity Engine global session rules have no device condition; the matrix's managed-device rule stands for a Classic Engine sign-on rule",
+	"okta.policies.rules.list [].conditions.people.groups: unrecorded field":             "the sandbox's sign-on rules exclude no group",
+	"okta.policies.rules.list [].conditions.people.users.exclude[]: unrecorded field":    "the sandbox's sign-on rules exclude no user, so the recording holds only empty lists",
+	"okta.iam.assignees.list _links: unrecorded field":                                   "the sandbox's admins fit one page, so the recording holds no next page's link, which Okta's API reference puts in _links.next.href",
+	"okta.iam.roles.list _links.next: unrecorded field":                                  "the sandbox's roles fit one page, so the recording holds no next page's link, which Okta's API reference puts in _links.next.href",
+	"okta.policies.rules.list [].actions.idp.providers[].id: unrecorded field":           simRoutingUnrecorded,
+	"okta.policies.rules.list [].conditions.userIdentifier.type: unrecorded field":       simRoutingUnrecorded,
+	"okta.policies.rules.list [].conditions.userIdentifier.patterns[]: unrecorded field": simRoutingUnrecorded,
+	"okta.policies.rules.list [].conditions.network.include: unrecorded field":           simRoutingUnrecorded + "; the sandbox's sign-on rules name no zone",
+	"okta.idps.list []: unrecorded field":                                                "the sandbox has no identity provider; each follows the SAML 2.0 provider in Okta's API reference (SamlIdPResponse)",
 }
 
-// simRoutingUnrecorded is why the recording can't vouch for the IdP routing
-// policy and its rules.
-const simRoutingUnrecorded = "the recording was made by a collector that didn't read the IdP routing policy, so its shape follows Okta's API reference (IdpDiscoveryPolicyRule) and its examples"
+// simRoutingUnrecorded is why the recording can't vouch for a rule that
+// routes users to an identity provider.
+const simRoutingUnrecorded = "the sandbox's IdP routing policy holds only its Default Rule, which sends everyone to Okta, so a rule that routes users follows Okta's API reference (IdpDiscoveryPolicyRule) and its examples"
 
 // simStanding are differences that hold wherever the collector reads the
 // value.
@@ -428,14 +427,11 @@ func TestSimulatorMatchesRecording(t *testing.T) {
 // simRecordingKnown lists the ways the simulator is known to differ from
 // the recording, with why each is left.
 var simRecordingKnown = map[string]string{
-	"GET acme.okta.com/api/v1/logs?limit=200&since=2026-10-13T01:27:15Z&sortOrder=DESCENDING []: missing (recorded object, simulated nothing)": "the simulator's System Log holds no events",
+	"GET acme.okta.com/api/v1/logs?limit=200&since=2026-11-24T06:28:14Z&sortOrder=DESCENDING []: missing (recorded object, simulated nothing)": "the simulator's System Log holds no events",
 	"GET acme.okta.com/api/v1/users/{id}/factors [].profile.authenticatorName: type (recorded null or string, simulated string)":               "each simulated WebAuthn factor copies the first recorded one, whose authenticator has a name; the roster doesn't say which keys have none",
 	"GET acme.okta.com/api/v1/groups/{id}/users?limit=200: count (recorded 19, simulated 21)":                                                  "the recording reads the members of the three groups policies name; the simulator answers for every group, and the ID rewrite joins them",
 	"GET acme.okta.com/api/v1/users/{id}/roles: count (recorded 3, simulated 4)":                                                               "the collector skips the roles of an admin whose account isn't enabled, the suspended one here; the simulator answers for every assignee, and the ID rewrite joins them",
-	"GET acme.okta.com/api/v1/logs?limit=200&since=2026-10-13T01:27:15Z&sortOrder=DESCENDING: count (recorded 200, simulated 0)":               "the simulator's System Log holds no events",
-	"GET acme.okta.com/api/v1/policies/{id}/rules: count (recorded 9, simulated 10)":                                                           simRoutingUnrecorded + "; the ID rewrite joins the routing policy's Default Rule to the other policies' rules",
-	"GET acme.okta.com/api/v1/policies/{id}/rules [].actions.idp: extra (recorded nothing, simulated object)":                                  simRoutingUnrecorded,
-	"GET acme.okta.com/api/v1/policies/{id}/rules [].type: values (recorded nothing, simulated IDP_DISCOVERY)":                                 simRoutingUnrecorded,
+	"GET acme.okta.com/api/v1/logs?limit=200&since=2026-11-24T06:28:14Z&sortOrder=DESCENDING: count (recorded 40, simulated 0)":                "the simulator's System Log holds no events",
 }
 
 // simObjectID is an Okta object ID in a URL's path: a user, group, policy,
