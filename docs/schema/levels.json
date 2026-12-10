@@ -1,0 +1,17 @@
+{
+  "trust": {
+    "question": "Do they pass?",
+    "summary": "Org-level aggregates and on/off flags: MFA, phishing-resistant MFA, and SSO coverage, user status and app provisioning percentages, privileged-user counts, and policy and managed-device coverage, each with its count. No user logins, app names, policy details, or system-log events.",
+    "access": ["okta.users.read", "okta.groups.read", "okta.apps.read", "okta.policies.read", "okta.roles.read", "okta.deviceAssurance.read"]
+  },
+  "audit": {
+    "question": "Where is the gap?",
+    "summary": "Adds per-entity rows with login as the only user identifier: user, app, group, network zone, IdP, hook, and API token inventories, per-policy and per-admin summaries, and 7-day counts of security-relevant system-log events.",
+    "access": ["okta.authenticators.read", "okta.networkZones.read", "okta.idps.read", "okta.eventHooks.read", "okta.inlineHooks.read", "okta.logs.read", "okta.orgs.read", "okta.apiTokens.read"]
+  },
+  "internal": {
+    "question": "Who or what specifically?",
+    "summary": "Adds per-user factor lists and activity timestamps, group member logins, per-policy rule conditions and actions, network zone and IdP definitions, and a slice of security-relevant system-log events.",
+    "access": []
+  }
+}

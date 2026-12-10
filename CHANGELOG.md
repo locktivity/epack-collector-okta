@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## v0.5.6
+
+- The collector is built on epack v0.14.1 and Go 1.27.4. The test suites declare each check they turn off or soften as a waiver with a reason and an expiry date, and `make check` runs what CI runs.
+- An app with no label fails the app read with `invalid_response`, since the label tells Okta's own apps apart. So does an OpenID Connect app with a client ID and no grant types, since its grant types tell an API service app apart. The app counts are left out with a gap that names `okta.apps.list`.
+- A group with no member statistics leaves its `member_count` out with a gap that names `okta.groups.list`.
+- Each release attaches `epack-collector-okta.manifest.json`, which the binary prints with `--describe`: every field the collector can write, with its label, summary, kind, topic and level, the vendor page that explains it where one does, and for each level the question it answers and the access it needs, from `docs/schema/levels.json`. The schema now gives every number and true-or-false value a kind and a topic, and most other fields too, with `context` for identifiers, timestamps and notes on the collection that no reviewer judges.
+
 ## v0.5.5
 
 - The collector is built on epack v0.12.2.

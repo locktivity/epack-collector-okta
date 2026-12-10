@@ -2,7 +2,6 @@ package collector
 
 import (
 	"context"
-	"errors"
 	"fmt"
 	"sort"
 
@@ -90,10 +89,10 @@ func (c *Collector) collectGroups(ctx context.Context, level componentsdk.Level)
 			Source:      g.Type,
 			Description: g.Profile.Description,
 		}
-		if g.Embedded != nil && g.Embedded.Stats != nil {
-			row.MemberCount = intPtr(g.Embedded.Stats.UsersCount)
+		if g.StatsErr != nil {
+			row.countErr = g.StatsErr
 		} else {
-			row.countErr = invalidGroup("has no member statistics")
+			row.MemberCount = g.Embedded.Stats.UsersCount
 		}
 		row.CreatedAt = formatTime(g.Created)
 		out.Inventory = append(out.Inventory, row)
@@ -179,8 +178,4 @@ func (c *Collector) fillGroupMemberLoginsWithBudget(ctx context.Context, out *Gr
 		row.MemberLogins = logins
 		remaining -= len(logins)
 	}
-}
-
-func invalidGroup(problem string) error {
-	return componentsdk.CodeError(componentsdk.CodeInvalidResponse, errors.New("the group "+problem))
 }

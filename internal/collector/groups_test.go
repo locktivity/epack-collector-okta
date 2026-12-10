@@ -9,9 +9,7 @@ import (
 )
 
 func stats(n int) *okta.GroupEmbedded {
-	return &okta.GroupEmbedded{Stats: &struct {
-		UsersCount int `json:"usersCount"`
-	}{UsersCount: n}}
+	return &okta.GroupEmbedded{Stats: &okta.GroupStats{UsersCount: &n}}
 }
 
 func groupsTestClient() *mockOktaClient {
