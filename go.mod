@@ -6,13 +6,13 @@ toolchain go1.27.5
 
 require (
 	github.com/golang-jwt/jwt/v5 v5.4.0
-	github.com/locktivity/epack v0.14.1
+	github.com/locktivity/epack v0.14.2
 )
 
 require (
 	github.com/aws/smithy-go v1.28.5 // indirect
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.2 // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 )
