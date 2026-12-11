@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/golang-jwt/jwt/v5 v5.4.0
-	github.com/locktivity/epack v0.14.2
+	github.com/locktivity/epack v0.14.3
 )
 
 require (
