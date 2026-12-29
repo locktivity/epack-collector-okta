@@ -193,8 +193,11 @@ func (c *Collector) fillUsers(p *OrgPosture, m *userMetricsCollector, level comp
 	p.Users.InventoryDropped = m.inventoryDropped
 	for i, row := range m.inventory {
 		if row.factorsErr != nil {
-			c.gaps.notCollected(row.factorsErr, rowPointer("/users/inventory", i, "factors"),
+			c.gaps.notCollected(row.factorsErr,
 				rowPointer("/users/inventory", i, "has_active_mfa"), rowPointer("/users/inventory", i, "has_phishing_resistant_mfa"))
+			if level.AtLeast(componentsdk.LevelInternal) {
+				c.gaps.notCollected(row.factorsErr, rowPointer("/users/inventory", i, "factors"))
+			}
 		}
 		if row.groupsErr != nil {
 			c.gaps.notCollected(row.groupsErr, rowPointer("/users/inventory", i, "group_ids"))
@@ -230,12 +233,14 @@ func (c *Collector) processUser(ctx context.Context, user okta.User, inactiveThr
 
 	if level.AtLeast(componentsdk.LevelAudit) {
 		row := userInventoryRow(user)
+		if factorsErr != nil {
+			row.factorsErr = factorsErr
+		} else {
+			row.HasActiveMFA = boolPtr(metrics.hasMFAByUser[user.ID])
+			row.HasPhishingResistantMFA = boolPtr(metrics.hasPhishingByUser[user.ID])
+		}
 		if level.AtLeast(componentsdk.LevelInternal) {
-			c.enrichUserRowInternal(ctx, &row, user, factors, factorsErr)
-			if factorsErr == nil {
-				row.HasActiveMFA = boolPtr(metrics.hasMFAByUser[user.ID])
-				row.HasPhishingResistantMFA = boolPtr(metrics.hasPhishingByUser[user.ID])
-			}
+			c.enrichUserRowInternal(ctx, &row, user, factors)
 		}
 		metrics.inventory = append(metrics.inventory, row)
 	}
@@ -244,15 +249,13 @@ func (c *Collector) processUser(ctx context.Context, user okta.User, inactiveThr
 // enrichUserRowInternal adds internal-level activity timestamps, the enrolled
 // factor list, and group-membership IDs to a user inventory row. A list that
 // could not be read is left out, and its error kept for the gap.
-func (c *Collector) enrichUserRowInternal(ctx context.Context, row *User, user okta.User, factors []UserFactor, factorsErr error) {
+func (c *Collector) enrichUserRowInternal(ctx context.Context, row *User, user okta.User, factors []UserFactor) {
 	row.LastLoginAt = formatTime(user.LastLogin)
 	row.LastUpdatedAt = formatTime(user.LastUpdated)
 	row.StatusChangedAt = formatTime(user.StatusChanged)
 	row.PasswordChangedAt = formatTime(user.PasswordChanged)
 
-	if factorsErr != nil {
-		row.factorsErr = factorsErr
-	} else {
+	if row.factorsErr == nil {
 		if factors == nil {
 			factors = []UserFactor{}
 		}
@@ -427,8 +430,9 @@ func (c *Collector) collectAuthenticatorMetrics(ctx context.Context, userMetrics
 // UserMetrics contains user status percentages (all 0-100). Each is null when
 // the user list could not be read or the org has no users.
 //
-// Audit adds the per-user inventory (login + status + type + created-at). Internal
-// adds per-user activity timestamps, factor lists, and group membership.
+// Audit adds the per-user inventory (login + status + type + created-at + MFA
+// flags). Internal adds per-user activity timestamps, factor lists, and group
+// membership.
 type UserMetrics struct {
 	TotalCount           *int `json:"total_count"`            // Users other than deprovisioned ones; the population of the suspended percentage
 	EnabledCount         *int `json:"enabled_count"`          // Users whose account is enabled; the population of the other user percentages
@@ -458,16 +462,17 @@ type User struct {
 	UserType  string `json:"user_type"` // Coarse "Human" / "Service" classification
 	CreatedAt string `json:"created_at,omitempty"`
 
-	// Internal-level fields. The MFA flags restate the factor list, and are
-	// left out with it when the user's factors could not be read.
-	LastLoginAt             string       `json:"last_login_at,omitempty"`
-	LastUpdatedAt           string       `json:"last_updated_at,omitempty"`
-	StatusChangedAt         string       `json:"status_changed_at,omitempty"`
-	PasswordChangedAt       string       `json:"password_changed_at,omitempty"`
-	HasActiveMFA            *bool        `json:"has_active_mfa,omitempty"`
-	HasPhishingResistantMFA *bool        `json:"has_phishing_resistant_mfa,omitempty"`
-	Factors                 []UserFactor `json:"factors,omitempty"`
-	GroupIDs                []string     `json:"group_ids,omitempty"`
+	// Left out when the user's factors could not be read.
+	HasActiveMFA            *bool `json:"has_active_mfa,omitempty"`
+	HasPhishingResistantMFA *bool `json:"has_phishing_resistant_mfa,omitempty"`
+
+	// Internal-level fields.
+	LastLoginAt       string       `json:"last_login_at,omitempty"`
+	LastUpdatedAt     string       `json:"last_updated_at,omitempty"`
+	StatusChangedAt   string       `json:"status_changed_at,omitempty"`
+	PasswordChangedAt string       `json:"password_changed_at,omitempty"`
+	Factors           []UserFactor `json:"factors,omitempty"`
+	GroupIDs          []string     `json:"group_ids,omitempty"`
 
 	factorsErr error
 	groupsErr  error

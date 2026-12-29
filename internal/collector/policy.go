@@ -58,7 +58,7 @@ func (c *Collector) collectPolicyMetrics(ctx context.Context, userMetrics *userM
 	if level.AtLeast(componentsdk.LevelAudit) {
 		metrics.policies = make([]PolicySummary, 0, len(allPolicies))
 		for _, sp := range allPolicies {
-			metrics.policies = append(metrics.policies, policySummary(sp, level))
+			metrics.policies = append(metrics.policies, policySummary(sp))
 		}
 	}
 
@@ -148,28 +148,26 @@ func (m *policyMetricsCollector) updateSignOnTimeouts(policies []scopedPolicy) {
 	}
 }
 
-// policySummary projects a scopedPolicy onto its audit-level summary row. At
-// internal level it also attaches per-rule condition / action details.
-func policySummary(sp scopedPolicy, level componentsdk.Level) PolicySummary {
+// policySummary projects a scopedPolicy onto its audit-level summary row, with
+// each rule's condition / action details.
+func policySummary(sp scopedPolicy) PolicySummary {
 	summary := PolicySummary{
 		Name:      sp.policy.Name,
 		Type:      sp.policy.Type,
 		Status:    sp.policy.Status,
 		Priority:  sp.policy.Priority,
 		RuleCount: len(sp.rules),
+		Rules:     make([]PolicyRuleDetail, 0, len(sp.rules)),
 		people:    sp.policy.Conditions.People,
 	}
-	if level.AtLeast(componentsdk.LevelInternal) {
-		summary.Rules = make([]PolicyRuleDetail, 0, len(sp.rules))
-		for _, rule := range sp.rules {
-			summary.Rules = append(summary.Rules, policyRuleDetail(rule))
-		}
+	for _, rule := range sp.rules {
+		summary.Rules = append(summary.Rules, policyRuleDetail(rule))
 	}
 	return summary
 }
 
-// policyRuleDetail flattens a policy rule's conditions and actions for internal
-// emission. Field names are collector-defined, not Okta-internal identifiers.
+// policyRuleDetail flattens a policy rule's conditions and actions. Field names
+// are collector-defined, not Okta-internal identifiers.
 func policyRuleDetail(rule okta.PolicyRule) PolicyRuleDetail {
 	detail := PolicyRuleDetail{
 		Name:     rule.Name,
@@ -392,22 +390,20 @@ func (p PolicyConfig) mayRequireMore(required *bool) bool {
 	return p.appSignInPolicies || p.appsErr != nil
 }
 
-// PolicySummary is a per-policy summary (audit+). Internal adds per-rule details.
+// PolicySummary is a per-policy summary with per-rule details (audit+).
 type PolicySummary struct {
-	Name         string `json:"name"`
-	Type         string `json:"type"`
-	Status       string `json:"status"`
-	Priority     int    `json:"priority"`
-	RuleCount    int    `json:"rule_count"`
-	ScopeSummary string `json:"scope_summary,omitempty"` // ScopeGroupAssigned or ScopeEveryone
-
-	// Internal-level field.
-	Rules []PolicyRuleDetail `json:"rules,omitempty"`
+	Name         string             `json:"name"`
+	Type         string             `json:"type"`
+	Status       string             `json:"status"`
+	Priority     int                `json:"priority"`
+	RuleCount    int                `json:"rule_count"`
+	ScopeSummary string             `json:"scope_summary,omitempty"` // ScopeGroupAssigned or ScopeEveryone
+	Rules        []PolicyRuleDetail `json:"rules,omitempty"`
 
 	people *okta.PolicyPeopleCondition
 }
 
-// PolicyRuleDetail captures a policy rule's conditions and actions (internal).
+// PolicyRuleDetail captures a policy rule's conditions and actions (audit+).
 type PolicyRuleDetail struct {
 	Name     string `json:"name"`
 	Priority *int   `json:"priority,omitempty"` // absent when Okta sends none

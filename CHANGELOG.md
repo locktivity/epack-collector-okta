@@ -1,8 +1,10 @@
 # Changelog
 
-## Unreleased
+## v0.5.8
 
 - The collector is built on epack v0.14.3.
+- An audit run lists who is in each group (`groups.inventory[].member_logins`). Each group's `member_count` is then the number of members read, and only a group past the 200,000-row cap has Okta's group statistics. The run reads each group's members, one call per 200, with `okta.groups.read`, which trust already needs. Through v0.5.7 only an internal run listed members.
+- An audit run writes each user's and admin's `has_active_mfa` and `has_phishing_resistant_mfa`, how each admin's roles are assigned (`role_assignment_source`), each policy's `rules`, and each API token's `created_by_login` and `network_zone_scoped`. Through v0.5.7 only an internal run did. Last sign-in times, enrolled factors and system-log events are still written only at internal.
 
 ## v0.5.7
 

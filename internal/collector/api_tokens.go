@@ -16,8 +16,8 @@ const recentlyUsedWindow = 30 * 24 * time.Hour
 // Collected at audit and above; trust omits it.
 //
 // Audit: active token count + recently-used (30d) count + per-token ID + name +
-// status + created-at.
-// Internal: + created-by login + last-used + network-zone scope.
+// status + created-at + created-by login + network-zone scope.
+// Internal: + last-used.
 //
 // Hard rule: token secret values are not exposed by the Okta API and are never
 // emitted.
@@ -30,15 +30,15 @@ type APITokens struct {
 
 // APITokenSummary is a per-token row (audit+).
 type APITokenSummary struct {
-	ID        string `json:"id"`
-	Name      string `json:"name"`
-	Status    string `json:"status"`
-	CreatedAt string `json:"created_at,omitempty"`
-
-	// Internal-level fields.
+	ID                string `json:"id"`
+	Name              string `json:"name"`
+	Status            string `json:"status"`
+	CreatedAt         string `json:"created_at,omitempty"`
 	CreatedByLogin    string `json:"created_by_login,omitempty"`
-	LastUsedAt        string `json:"last_used_at,omitempty"`
 	NetworkZoneScoped *bool  `json:"network_zone_scoped,omitempty"`
+
+	// Internal-level field.
+	LastUsedAt string `json:"last_used_at,omitempty"`
 }
 
 func (c *Collector) collectAPITokens(ctx context.Context, level componentsdk.Level, users *userMetricsCollector) *APITokens {
@@ -78,15 +78,19 @@ func (c *Collector) collectAPITokens(ctx context.Context, level componentsdk.Lev
 	loginByID := users.loginByID()
 	out.Inventory = make([]APITokenSummary, 0, len(tokens))
 	for i, t := range tokens {
-		row := APITokenSummary{ID: t.ID, Name: t.Name, Status: t.Status, CreatedAt: formatTime(t.Created)}
+		if users.err != nil && t.UserID != "" {
+			c.gaps.notCollected(users.err, rowPointer("/api_tokens/inventory", i, "created_by_login"))
+		}
+		row := APITokenSummary{
+			ID:                t.ID,
+			Name:              t.Name,
+			Status:            t.Status,
+			CreatedAt:         formatTime(t.Created),
+			CreatedByLogin:    loginByID[t.UserID],
+			NetworkZoneScoped: boolPtr(len(t.Network.Include) > 0),
+		}
 		if level.AtLeast(componentsdk.LevelInternal) {
-			if users.err != nil && t.UserID != "" {
-				c.gaps.notCollected(users.err, rowPointer("/api_tokens/inventory", i, "created_by_login"))
-			}
-			row.CreatedByLogin = loginByID[t.UserID]
 			row.LastUsedAt = formatTime(t.LastUpdated)
-			scoped := len(t.Network.Include) > 0
-			row.NetworkZoneScoped = &scoped
 		}
 		out.Inventory = append(out.Inventory, row)
 	}

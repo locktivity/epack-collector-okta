@@ -41,7 +41,7 @@ func TestGroups_OmittedAtTrust(t *testing.T) {
 	}
 }
 
-func TestGroups_AuditAndInternal(t *testing.T) {
+func TestGroups_InventoryListsMembersAtAudit(t *testing.T) {
 	c := NewWithClient(Config{OrgDomain: "test.okta.com"}, groupsTestClient())
 
 	audit, err := c.Collect(context.Background(), componentsdk.LevelAudit)
@@ -61,16 +61,8 @@ func TestGroups_AuditAndInternal(t *testing.T) {
 	if audit.Groups.Inventory[0].Name != "Engineers" {
 		t.Errorf("expected Engineers first, got %+v", audit.Groups.Inventory[0])
 	}
-	if audit.Groups.Inventory[0].MemberLogins != nil {
-		t.Errorf("expected no member logins at audit, got %v", audit.Groups.Inventory[0].MemberLogins)
-	}
-
-	internal, err := c.Collect(context.Background(), componentsdk.LevelInternal)
-	if err != nil {
-		t.Fatalf("internal error: %v", err)
-	}
-	if len(internal.Groups.Inventory[0].MemberLogins) != 2 {
-		t.Errorf("expected 2 member logins for Engineers at internal, got %v", internal.Groups.Inventory[0].MemberLogins)
+	if len(audit.Groups.Inventory[0].MemberLogins) != 2 {
+		t.Errorf("expected 2 member logins for Engineers at audit, got %v", audit.Groups.Inventory[0].MemberLogins)
 	}
 }
 

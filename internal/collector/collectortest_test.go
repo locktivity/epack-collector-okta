@@ -1,6 +1,7 @@
 package collector
 
 import (
+	"encoding/json"
 	"errors"
 	"fmt"
 	"io/fs"
@@ -11,6 +12,7 @@ import (
 	"sort"
 	"testing"
 
+	"github.com/locktivity/epack-collector-okta/internal/okta"
 	"github.com/locktivity/epack/componentsdk"
 	"github.com/locktivity/epack/componentsdk/collectortest"
 )
@@ -204,7 +206,7 @@ func kitRefusedLogGap(call int, missing, warning string) map[string]any {
 
 // kitLargeOrgScenario is the canvas's sample run at the audit level: three
 // factor reads throttled once each, and the system log read refused, as the
-// 1,243rd call, because the token lacks okta.logs.read.
+// 1,246th call, because the token lacks okta.logs.read.
 func kitLargeOrgScenario() collectortest.Scenario {
 	t := kitLargeOrg()
 	granted := kitWithout(kitAuditScopes, "okta.logs.read")
@@ -243,11 +245,11 @@ func kitLargeOrgScenario() collectortest.Scenario {
 	pins.row(213, throttled(214)).row(214, retried(214, 1052)).
 		row(538, throttled(538)).row(539, retried(538, 1003)).
 		row(874, throttled(873)).row(875, retried(873, 1068)).
-		row(1000, map[string]any{"call": 1244, "operation": "okta.logs.list", "step": "system_log", "attempt": 1, "start_ms": 0, "status": 403, "vendor_code": "E0000006"})
+		row(1000, map[string]any{"call": 1247, "operation": "okta.logs.list", "step": "system_log", "attempt": 1, "start_ms": 0, "status": 403, "vendor_code": "E0000006"})
 	pins.result["/calls/requests/1001"] = collectortest.Absent
-	pins.result["/calls/requests_dropped"] = 249
+	pins.result["/calls/requests_dropped"] = 252
 	pins.result["/calls/problem_requests_dropped"] = 0
-	pins.onlyGap(kitOAuthGap(kitRefusedLogGap(1244, "okta.logs.read", "system log: access denied (403; grant okta.logs.read and an admin role that can read it)")))
+	pins.onlyGap(kitOAuthGap(kitRefusedLogGap(1247, "okta.logs.read", "system log: access denied (403; grant okta.logs.read and an admin role that can read it)")))
 	return collectortest.Scenario{
 		Name:      "large org with throttled factor reads and a refused system log read",
 		Config:    map[string]any{"level": "audit"},
@@ -389,7 +391,7 @@ func TestCollectorKitOAuth(t *testing.T) {
 				Name:      "system log refused for the service app's admin role",
 				Config:    map[string]any{"level": "audit"},
 				Responses: append([]collectortest.Response{kitLogsRefused()}, kitOAuthResponsesGranting(kitTenant(), kitAuditScopes)...),
-				Expect: newKitPins().appSignIn(kitAuditScopes, kitAuditScopes).onlyGap(kitOAuthGap(kitRefusedLogGap(34, "",
+				Expect: newKitPins().appSignIn(kitAuditScopes, kitAuditScopes).onlyGap(kitOAuthGap(kitRefusedLogGap(37, "",
 					"system log: access denied (403; okta.logs.read is granted, so the service app needs an admin role that can read it)"))).expect(),
 			},
 		}, kitRecordings(t, "okta")...),
@@ -415,7 +417,7 @@ func kitRecordings(t *testing.T, names ...string) []collectortest.Scenario {
 		case err != nil:
 			t.Fatal(err)
 		default:
-			out = append(out, kitAnswerRecordedRouting(kitEndRecordedSystemLog(kitRefilterRecordedSystemLog(sc))))
+			out = append(out, kitAnswerRecordedGroups(kitAnswerRecordedRouting(kitEndRecordedSystemLog(kitRefilterRecordedSystemLog(sc)))))
 		}
 	}
 	return out
@@ -451,6 +453,29 @@ func kitAnswerRecordedRouting(sc collectortest.Scenario) collectortest.Scenario 
 	routing := kitBase + "/api/v1/policies?type=" + PolicyTypeIdPDiscovery
 	if !slices.ContainsFunc(sc.Responses, func(r collectortest.Response) bool { return r.URL == routing }) {
 		sc.Responses = append(sc.Responses, collectortest.Response{Operation: "okta.policies.list", URL: routing, Body: "[]"})
+	}
+	return sc
+}
+
+// kitAnswerRecordedGroups answers the member list of each group the recording
+// has no members for with an empty one. The recording was made when an audit
+// run read only the members of the groups policies name. Record the sandbox
+// again to replace it with Okta's answers.
+func kitAnswerRecordedGroups(sc collectortest.Scenario) collectortest.Scenario {
+	for _, r := range sc.Responses {
+		if r.Operation != "okta.groups.list" {
+			continue
+		}
+		var groups []okta.Group
+		if err := json.Unmarshal([]byte(r.Body), &groups); err != nil {
+			continue
+		}
+		for _, g := range groups {
+			members := kitBase + "/api/v1/groups/" + g.ID + "/users?limit=200"
+			if !slices.ContainsFunc(sc.Responses, func(r collectortest.Response) bool { return r.URL == members }) {
+				sc.Responses = append(sc.Responses, collectortest.Response{Operation: "okta.groups.users.list", URL: members, Body: "[]"})
+			}
+		}
 	}
 	return sc
 }

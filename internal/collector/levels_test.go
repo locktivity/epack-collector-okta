@@ -129,11 +129,22 @@ func TestLevels_AuditShapes(t *testing.T) {
 	if p.Users.Inventory == nil {
 		t.Fatal("expected non-nil user inventory at audit")
 	}
-	if len(p.Users.Inventory) > 0 && (p.Users.Inventory[0].Factors != nil || p.Users.Inventory[0].LastLoginAt != "" || p.Users.Inventory[0].HasActiveMFA != nil) {
+	if len(p.Users.Inventory) > 0 && (p.Users.Inventory[0].Factors != nil || p.Users.Inventory[0].LastLoginAt != "" || p.Users.Inventory[0].GroupIDs != nil) {
 		t.Error("audit must not populate internal per-user fields")
 	}
-	if len(p.PrivilegedAccess.Inventory) > 0 && (p.PrivilegedAccess.Inventory[0].HasActiveMFA != nil || p.PrivilegedAccess.Inventory[0].HasPhishingResistantMFA != nil) {
-		t.Error("audit must not carry the admins' MFA flags")
+	if len(p.Users.Inventory) == 0 || p.Users.Inventory[0].HasActiveMFA == nil || p.Users.Inventory[0].HasPhishingResistantMFA == nil {
+		t.Error("audit expected each user's MFA flags")
+	}
+	if len(p.PrivilegedAccess.Inventory) == 0 || p.PrivilegedAccess.Inventory[0].HasActiveMFA == nil || p.PrivilegedAccess.Inventory[0].HasPhishingResistantMFA == nil {
+		t.Error("audit expected each admin's MFA flags")
+	} else if admin := p.PrivilegedAccess.Inventory[0]; admin.RoleAssignmentSource != "direct" || admin.LastLoginAt != "" {
+		t.Errorf("audit admin = source %q, last login %q; want direct and no last login", admin.RoleAssignmentSource, admin.LastLoginAt)
+	}
+	if len(p.Policy.Policies) == 0 || len(p.Policy.Policies[0].Rules) == 0 {
+		t.Error("audit expected each policy's rules")
+	}
+	if token := p.APITokens.Inventory[0]; token.CreatedByLogin != "alice@acme.com" || token.NetworkZoneScoped == nil || token.LastUsedAt != "" {
+		t.Errorf("audit token = %+v; want its creator and network scope, and no last-used time", token)
 	}
 	if p.SystemLog == nil || p.SystemLog.CountByCategory == nil {
 		t.Error("system_log audit counts expected")

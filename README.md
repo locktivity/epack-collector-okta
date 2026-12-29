@@ -20,25 +20,25 @@ The collector supports three cumulative levels, selected by the `level` key in
 `epack.yaml`. Each higher level is a strict superset of the one below it.
 
 - **trust** (default): org-level aggregates only (counts, percentages, on/off flags). No user logins, app names, policy details, or system-log events. Matches the collector's long-standing output.
-- **audit**: adds per-entity detail for an auditor: user / app / group / network-zone / IdP / hook / API-token inventories, per-policy and per-admin summaries, and 7-day counts of security-relevant system-log events. Login is the only user identifier; profile attributes beyond login are excluded.
-- **internal**: adds the rawest data for ongoing internal monitoring and review: per-user factor lists and activity timestamps, group member logins, per-policy rule conditions and actions, network-zone and IdP definitions, and the security-relevant system-log event slice.
+- **audit**: adds per-entity detail for an auditor: users with their MFA status, admins with their roles, groups with their members, apps, network zones, IdPs, hooks, and API tokens with who created them. Also adds each policy's rules and 7-day counts of security-relevant system-log events. Login is the only user identifier; profile attributes beyond login are excluded.
+- **internal**: adds the rawest data for ongoing internal monitoring and review: per-user factor lists and activity timestamps, network-zone and IdP definitions, hook endpoint hosts, and the security-relevant system-log event slice.
 
 User profile attributes beyond login, password hashes, session tokens, IdP
 signing keys / client secrets, hook authentication headers, and full hook / SSO
 URLs are **never** emitted at any level. See [docs/levels.md](docs/levels.md)
 for the full per-surface, per-level breakdown.
 
-For very large orgs, internal-level inventories are capped (50,000 users, 5,000
+For very large orgs, inventories are capped (50,000 users, 5,000
 apps, 10,000 groups, 200,000 total group-membership rows, 5,000 system-log
 events); a `*_truncated` flag and dropped-row count mark any cap that fires.
-Recommend `--timeout 30m` for orgs over 10,000 users at `internal`.
+Recommend `--timeout 30m` for orgs over 10,000 users at `audit` and `internal`.
 
 ```yaml
 collectors:
   okta:
-    source: locktivity/epack-collector-okta@^0.2
-    level: audit   # trust | audit | internal
+    source: locktivity/epack-collector-okta@^0.5
     config:
+      level: audit   # trust | audit | internal
       org_domain: company.okta.com
 ```
 

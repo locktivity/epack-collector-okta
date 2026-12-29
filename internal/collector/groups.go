@@ -12,37 +12,35 @@ import (
 // Groups is the groups surface. It is collected at audit and above; trust omits
 // it.
 //
-// Audit: total count + count by source + per-group inventory.
-// Internal: per-group member-login list (capped at GroupMembershipsCap total
-// rows across all groups; smallest groups truncated first).
+// Audit: total count + count by source + per-group inventory, each with its
+// member logins (capped at GroupMembershipsCap total rows across all groups;
+// smallest groups truncated first).
 type Groups struct {
 	TotalCount    int            `json:"total_count"`
 	CountBySource map[string]int `json:"count_by_source"`
 
 	Inventory []GroupSummary `json:"inventory,omitempty"`
 
-	// Internal truncation signal for member-login lists.
+	// Truncation signal for member-login lists.
 	TruncatedMemberships        bool `json:"truncated_memberships,omitempty"`
 	TruncatedMembershipsDropped int  `json:"truncated_memberships_dropped,omitempty"`
 
 	everyoneID string // ID of the built-in Everyone group, or "" when the list has none
 }
 
-// GroupSummary is a per-group inventory row (audit+). Internal adds member logins.
+// GroupSummary is a per-group inventory row (audit+).
 //
-// MemberCount is Okta's group statistics at audit. At internal it counts the
-// members read live, so it matches MemberLogins; only a group past the
-// membership budget, whose members are not read, keeps the statistics.
+// MemberCount counts the members read live, so it matches MemberLogins; only a
+// group past the membership budget, whose members are not read, keeps Okta's
+// group statistics.
 type GroupSummary struct {
-	ID          string `json:"id"`
-	Name        string `json:"name"`
-	Type        string `json:"type"`
-	Source      string `json:"source"`
-	Description string `json:"description,omitempty"`
-	MemberCount *int   `json:"member_count"`
-	CreatedAt   string `json:"created_at,omitempty"`
-
-	// Internal-level field.
+	ID           string   `json:"id"`
+	Name         string   `json:"name"`
+	Type         string   `json:"type"`
+	Source       string   `json:"source"`
+	Description  string   `json:"description,omitempty"`
+	MemberCount  *int     `json:"member_count"`
+	CreatedAt    string   `json:"created_at,omitempty"`
 	MemberLogins []string `json:"member_logins,omitempty"`
 
 	countErr   error
@@ -111,9 +109,7 @@ func (c *Collector) collectGroups(ctx context.Context, level componentsdk.Level)
 		c.warn("groups: inventory truncated to %d (dropped %d)", GroupsCap, dropped)
 	}
 
-	if level.AtLeast(componentsdk.LevelInternal) {
-		c.fillGroupMemberLoginsWithBudget(ctx, out, GroupMembershipsCap)
-	}
+	c.fillGroupMemberLoginsWithBudget(ctx, out, GroupMembershipsCap)
 
 	for i, row := range out.Inventory {
 		if row.countErr != nil {
@@ -134,11 +130,11 @@ func statsCount(row GroupSummary) int {
 	return *row.MemberCount
 }
 
-// fillGroupMemberLoginsWithBudget populates per-group member-login lists for the
-// internal level, bounded by maxRows total member-rows across all groups. A
-// group's logins are emitted whole or not at all, and its member count is
-// the number of members read. Once a group does not fit, it and every smaller
-// group are left without logins.
+// fillGroupMemberLoginsWithBudget populates per-group member-login lists,
+// bounded by maxRows total member-rows across all groups. A group's logins are
+// emitted whole or not at all, and its member count is the number of members
+// read. Once a group does not fit, it and every smaller group are left without
+// logins.
 func (c *Collector) fillGroupMemberLoginsWithBudget(ctx context.Context, out *Groups, maxRows int) {
 	remaining := maxRows
 

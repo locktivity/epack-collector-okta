@@ -179,12 +179,13 @@ The surfaces above are the `trust` level. The `level` config knob (`trust` /
 [levels.md](levels.md) for the full per-surface, per-level breakdown.
 
 - **trust** (default): the org-level aggregates documented above.
-- **audit**: adds per-entity detail (user / app / group / network-zone / IdP /
-  hook / API-token inventories, per-policy and per-admin summaries, and 7-day
-  counts of security-relevant system-log events).
+- **audit**: adds per-entity detail (users with their MFA status, admins with
+  their roles, groups with their members, apps, network zones, IdPs, hooks, and
+  API tokens), each policy's rules, and 7-day counts of security-relevant
+  system-log events.
 - **internal**: adds the rawest detail (per-user factor lists and activity
-  timestamps, group member logins, per-policy rule conditions and actions,
-  network-zone and IdP definitions, and the system-log event slice).
+  timestamps, network-zone and IdP definitions, hook endpoint hosts, and the
+  system-log event slice).
 
 User profile attributes beyond login, passwords, session tokens, signing keys,
 client secrets, and hook auth headers are never emitted at any level.

@@ -9,9 +9,9 @@ removes a field that a lower level produced.
 
 | Level | Question it answers | What's in the artifact |
 |---|---|---|
-| `trust` (default) | Do they pass? | Org-level aggregates and on/off flags only. No user logins, app names, policy details, or system-log events. |
-| `audit` | Where is the gap? | Per-entity rows with identifying detail: user / app / group / network-zone / IdP / hook / API-token inventories, per-policy and per-admin summaries, and 7-day counts of security-relevant system-log events. Login is the only user identifier. |
-| `internal` | Who or what specifically? | Per-user factor lists and activity timestamps, group member logins, per-policy rule conditions and actions, network-zone and IdP definitions, and the security-relevant system-log event slice. |
+| `trust` (default) | Are controls operating effectively? | Org-level aggregates and on/off flags only. No user logins, app names, policy details, or system-log events. |
+| `audit` | Can a reviewer independently verify the controls? | Per-entity rows with identifying detail: users with their MFA status, admins with their roles, groups with their members, apps, network zones, IdPs, hooks, and API tokens with who created them. Also each policy's rules and 7-day counts of security-relevant system-log events. Login is the only user identifier. |
+| `internal` | Can someone investigate and remediate issues? | Per-user factor lists and activity timestamps, network-zone and IdP definitions, hook endpoint hosts, and the security-relevant system-log event slice. |
 
 ## Configuration
 
@@ -62,8 +62,8 @@ warning names the user's ID and gives the error as Okta returned it.
 ### Users (`users`)
 
 - **trust**: password-expired / locked-out / inactive / suspended percentages, each with its count of users.
-- **audit**: `inventory[]` per-user rows (login, status, coarse Human/Service type, created-at).
-- **internal**: each row gains last-login / last-updated / status-changed / password-changed timestamps, the enrolled-factor list, `has_active_mfa` and `has_phishing_resistant_mfa`, and group-membership IDs. The two flags restate what the factor list shows, and are left out with it, with a gap, when the user's factors could not be read. Below internal, rows carry no per-user MFA status.
+- **audit**: `inventory[]` per-user rows (login, status, coarse Human/Service type, created-at, `has_active_mfa` and `has_phishing_resistant_mfa`). The two flags are left out, with a gap, when the user's factors could not be read.
+- **internal**: each row gains last-login / last-updated / status-changed / password-changed timestamps, the enrolled-factor list, and group-membership IDs.
 
 ### Apps (`apps`)
 
@@ -73,14 +73,13 @@ warning names the user's ID and gives the error as Okta returned it.
 ### Privileged access (`privileged_access`)
 
 - **trust**: privileged-user / super-admin / standing-privileged counts, privileged MFA + phishing-resistant coverage, each with its count of admins.
-- **audit**: `inventory[]` per-privileged-user (login + assigned role names), `custom_roles[]` (custom admin roles; Okta Identity Governance feature, absent when not licensed; Okta's built-in Workflows Administrator role is left out).
-- **internal**: each privileged-user row gains role-assignment source (direct / group / mixed), last-login, `has_active_mfa`, and `has_phishing_resistant_mfa`.
+- **audit**: `inventory[]` per-privileged-user (login, assigned role names, role-assignment source (direct / group / mixed), `has_active_mfa`, and `has_phishing_resistant_mfa`), `custom_roles[]` (custom admin roles; Okta Identity Governance feature, absent when not licensed; Okta's built-in Workflows Administrator role is left out).
+- **internal**: each privileged-user row gains last-login.
 
 ### Policy (`policy`)
 
 - **trust**: active policy count, MFA-required flags + coverage % with the count of users an MFA requirement covers, session-lifetime and idle-timeout min/max.
-- **audit**: `policies[]` per-policy summary (name, type, status, priority, rule count, scope summary) for sign-on and MFA-enroll policies. A policy that includes the built-in Everyone group, as each default policy does, has the scope summary `everyone`.
-- **internal**: each policy gains `rules[]` with conditions (network, groups, device) and actions (access, require-factor, session limits, enroll mode).
+- **audit**: `policies[]` per-policy summary (name, type, status, priority, rule count, scope summary) for sign-on and MFA-enroll policies. A policy that includes the built-in Everyone group, as each default policy does, has the scope summary `everyone`. Each policy has `rules[]` with conditions (network, groups, device) and actions (access, require-factor, session limits, enroll mode).
 
 ### Device access (`device_access`)
 
@@ -95,8 +94,7 @@ sign-on policies apply to, to count the people those policies cover.
 ### Groups (`groups`)
 
 - **trust**: omitted.
-- **audit**: total count, count by source, and `inventory[]` per-group rows (id, name, type, source, description, member count, created-at). The member count is Okta's group statistics.
-- **internal**: each group gains `member_logins[]` (capped; see Truncation), and its member count becomes the number of members read, so the two agree. A group past the cap keeps the statistics.
+- **audit**: total count, count by source, and `inventory[]` per-group rows (id, name, type, source, description, member count, created-at, and `member_logins[]`, capped; see Truncation). The member count is the number of members read, so it matches the list. A group past the cap has Okta's group statistics instead.
 
 ### Network zones (`network_zones`)
 
@@ -113,8 +111,8 @@ sign-on policies apply to, to count the people those policies cover.
 ### API tokens (`api_tokens`)
 
 - **trust**: omitted.
-- **audit**: active SSWS-token count, recently-used (30d) count, and `inventory[]` per-token rows (id, name, status, created-at).
-- **internal**: each token gains created-by login, last-used, network-zone-scoped flag.
+- **audit**: active SSWS-token count, recently-used (30d) count, and `inventory[]` per-token rows (id, name, status, created-at, created-by login, network-zone-scoped flag).
+- **internal**: each token gains last-used.
 
 Reading API tokens needs `okta.apiTokens.read` and the SUPER_ADMIN role; on denial the surface is omitted with a gap and a diagnostic.
 
@@ -155,12 +153,12 @@ is 0 and the percentage is `null`. At audit and internal, the status-based
 user counts, `users.total_count` and `users.enabled_count` also match the rows
 of the user inventory,
 unless the inventory was cut short (see Truncation); the MFA counts match the
-rows' MFA flags at internal. Inactive apps, API service apps and Okta's own
+rows' MFA flags. Inactive apps, API service apps and Okta's own
 default apps are left out of the app counts and listed in the app inventory.
 
 ## Truncation
 
-Internal-level inventories are capped for very large orgs to keep artifacts
+Inventories are capped for very large orgs to keep artifacts
 within the per-collector size limit:
 
 | Surface | Cap | Sort (most-significant kept) |
@@ -174,7 +172,7 @@ within the per-collector size limit:
 When a cap fires, the surface sets a `*_truncated` flag and a dropped-row count.
 A group's member logins are emitted whole or not at all: once a group does not
 fit, it and every smaller group have none. For orgs over 10,000 users, run
-`internal` with `--timeout 30m`.
+`audit` and `internal` with `--timeout 30m`.
 
 ## Never emitted, at any level
 

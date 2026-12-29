@@ -378,10 +378,10 @@ var simPopulations = append(slices.DeleteFunc(slices.Clone(kitOAuthPopulations),
 	return !slices.Contains(simReads, p.Operation)
 }), collectortest.Population{Operation: "okta.zones.list", List: "/*/proxies", Reason: "A zone with no proxies has none; the sandbox recording's zones without proxies send them as null."})
 
-// simOmissions are the kit's omissions on simReads, the zones' proxies, and
-// the app sign-in policy link.
+// simOmissions are the kit's omissions on simReads, a policy rule's
+// priority, the zones' proxies, and the app sign-in policy link.
 var simOmissions = append(slices.DeleteFunc(slices.Clone(kitOmissions), func(o collectortest.Omission) bool {
-	return !slices.Contains(simReads, o.Operation)
+	return !slices.Contains(simReads, o.Operation) && o.Field != "/*/priority"
 }),
 	collectortest.Omission{Operation: "okta.zones.list", Field: "/*/proxies", Reason: "A zone with no proxies sends them as null; the sandbox recording sends null for four of its five zones."},
 	collectortest.Omission{Operation: "okta.apps.list", Field: "/*/_links/accessPolicy/href", Reason: "Only an Identity Engine org assigns apps a sign-in policy and links it as accessPolicy, so a Classic Engine org's apps send no link, and the collector reads the org's sign-on policies alone. The sandbox recording, from an Identity Engine org, links one on every app."},

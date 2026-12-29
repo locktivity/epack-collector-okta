@@ -376,7 +376,6 @@
               },
               "has_active_mfa": {
                 "type": "boolean",
-                "x-epack-level": "internal",
                 "description": "True when the user has at least one factor with status ACTIVE. Absent, with a gap, when the user's factors could not be read.",
                 "x-epack-label": "Has MFA",
                 "x-epack-summary": "Whether the person has at least one active multi-factor method. Left out when the person's methods could not be read.",
@@ -388,7 +387,6 @@
               },
               "has_phishing_resistant_mfa": {
                 "type": "boolean",
-                "x-epack-level": "internal",
                 "description": "True when one of the user's active factors is WebAuthn, U2F, or FastPass. Absent, with a gap, when the user's factors could not be read.",
                 "x-epack-label": "Has phishing-resistant MFA",
                 "x-epack-summary": "Whether one of the person's active methods is a passkey, a security key, or Okta FastPass. Left out when the person's methods could not be read.",
@@ -777,7 +775,6 @@
               "role_assignment_source": {
                 "type": "string",
                 "enum": ["direct", "group", "mixed"],
-                "x-epack-level": "internal",
                 "description": "How the user holds their admin roles: direct when each is assigned to the user, group when each comes through a group, or mixed for both.",
                 "x-epack-label": "How assigned",
                 "x-epack-summary": "Whether the person's admin roles are assigned directly, through a group, or both.",
@@ -797,7 +794,6 @@
               },
               "has_active_mfa": {
                 "type": "boolean",
-                "x-epack-level": "internal",
                 "description": "True when the admin has at least one factor with status ACTIVE. Absent, with a gap, when the admin's factors could not be read.",
                 "x-epack-label": "Admin has MFA",
                 "x-epack-summary": "Whether the admin has at least one active multi-factor method. Left out when the admin's methods could not be read.",
@@ -809,7 +805,6 @@
               },
               "has_phishing_resistant_mfa": {
                 "type": "boolean",
-                "x-epack-level": "internal",
                 "description": "True when one of the admin's active factors is WebAuthn, U2F, or FastPass. Absent, with a gap, when the admin's factors could not be read.",
                 "x-epack-label": "Admin has phishing-resistant MFA",
                 "x-epack-summary": "Whether one of the admin's active methods is a passkey, a security key, or Okta FastPass. Left out when the admin's methods could not be read.",
@@ -1067,7 +1062,6 @@
               },
               "rules": {
                 "type": "array",
-                "x-epack-level": "internal",
                 "description": "Rule conditions and actions",
                 "x-epack-label": "Policy rules",
                 "x-epack-summary": "Each rule's conditions and actions.",
@@ -1401,7 +1395,7 @@
     "groups": {
       "type": "object",
       "x-epack-level": "audit",
-      "description": "Group inventory and counts. Omitted at trust. Internal adds per-group member_logins (capped at 200000 total rows; smallest groups truncated first).",
+      "description": "Group inventory and counts. Omitted at trust. Member logins are capped at 200000 total rows; smallest groups truncated first.",
       "x-epack-label": "Groups",
       "x-epack-summary": "The org's groups and how many members each has.",
       "properties": {
@@ -1474,9 +1468,9 @@
                 "type": ["integer", "null"],
                 "minimum": 0,
                 "x-epack-rollup": {"rows": "member_logins", "as": "count"},
-                "description": "Okta's group statistics at audit. At internal, the members read live, so it matches member_logins; a group past the membership budget keeps the statistics.",
+                "description": "Number of members read live, so it matches member_logins. A group past the membership cap has Okta's group statistics instead.",
                 "x-epack-label": "Members",
-                "x-epack-summary": "Number of members in the group. At the audit level it comes from Okta's group statistics, which can lag the member list.",
+                "x-epack-summary": "Number of members in the group. For a group past the 200,000-row cap it comes from Okta's group statistics, which can lag the member list.",
                 "x-epack-kind": "count",
                 "x-epack-topic": "context"
               },
@@ -1491,8 +1485,7 @@
               },
               "member_logins": {
                 "type": "array",
-                "x-epack-level": "internal",
-                "items": {"type": "string", "x-epack-kind": "identifier"},
+                "items": {"type": "string", "x-epack-kind": "identifier", "x-epack-personal": true},
                 "description": "Okta logins of the group's members. A group can have a shorter list when the total cap applies.",
                 "x-epack-label": "Member logins",
                 "x-epack-summary": "Okta logins of the group's members. A group can list fewer members when the 200,000-row cap applies.",
@@ -1508,7 +1501,6 @@
         },
         "truncated_memberships": {
           "type": "boolean",
-          "x-epack-level": "internal",
           "description": "True when member lists were cut to stay within 200000 member rows in total. The smallest groups lose their lists first.",
           "x-epack-label": "Memberships truncated",
           "x-epack-summary": "Whether member lists stopped at 200,000 rows in total. The smallest groups lose their lists first.",
@@ -1519,7 +1511,6 @@
         },
         "truncated_memberships_dropped": {
           "type": "integer",
-          "x-epack-level": "internal",
           "description": "Number of member rows left out by that cap.",
           "x-epack-label": "Members left out",
           "x-epack-summary": "Number of member rows left out by the 200,000-row cap.",
@@ -1862,12 +1853,12 @@
               },
               "created_by_login": {
                 "type": "string",
-                "x-epack-level": "internal",
                 "description": "Okta login of the user who created the token. Absent when that user is not in the org's user list.",
                 "x-epack-label": "Created by",
                 "x-epack-summary": "Login of the person who created the token. Left out when they are not in the org's user list.",
                 "x-epack-kind": "identifier",
-                "x-epack-topic": "context"
+                "x-epack-topic": "context",
+                "x-epack-personal": true
               },
               "last_used_at": {
                 "type": "string",
@@ -1881,7 +1872,6 @@
               },
               "network_zone_scoped": {
                 "type": "boolean",
-                "x-epack-level": "internal",
                 "description": "True when the token's network condition limits it to one or more network zones.",
                 "x-epack-label": "Network-restricted",
                 "x-epack-summary": "Whether the token can be used only from certain network zones.",

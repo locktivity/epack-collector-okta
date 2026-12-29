@@ -176,23 +176,22 @@ func (c *Collector) fillPrivileged(p *OrgPosture, m *privilegedMetricsCollector,
 }
 
 // privilegedUserRow builds the audit-level inventory row for a privileged user.
-// Internal level adds the role-assignment source, the last-login timestamp,
-// and the MFA flags the user's factors give, which are left out when their
-// factors could not be read.
+// The MFA flags are left out when the user's factors could not be read.
+// Internal level adds the last-login timestamp.
 func privilegedUserRow(user okta.User, roles []okta.RoleAssignment, users *userMetricsCollector, level componentsdk.Level) PrivilegedUser {
 	row := PrivilegedUser{
-		Login: user.Profile.Login,
-		Roles: roleNames(roles),
+		Login:                user.Profile.Login,
+		Roles:                roleNames(roles),
+		RoleAssignmentSource: roleAssignmentSource(roles),
+	}
+	if err, failed := users.factorErrs[user.ID]; failed {
+		row.factorsErr = err
+	} else {
+		row.HasActiveMFA = boolPtr(users.hasMFAByUser[user.ID])
+		row.HasPhishingResistantMFA = boolPtr(users.hasPhishingByUser[user.ID])
 	}
 	if level.AtLeast(componentsdk.LevelInternal) {
-		row.RoleAssignmentSource = roleAssignmentSource(roles)
 		row.LastLoginAt = formatTime(user.LastLogin)
-		if err, failed := users.factorErrs[user.ID]; failed {
-			row.factorsErr = err
-		} else {
-			row.HasActiveMFA = boolPtr(users.hasMFAByUser[user.ID])
-			row.HasPhishingResistantMFA = boolPtr(users.hasPhishingByUser[user.ID])
-		}
 	}
 	return row
 }
@@ -403,16 +402,16 @@ type PrivilegedAccessMetrics struct {
 
 // PrivilegedUser is a per-privileged-user inventory row (audit+).
 //
-// Internal adds the role-assignment source and per-user activity timestamps.
+// Internal adds the last-login timestamp.
 type PrivilegedUser struct {
-	Login string   `json:"login"`
-	Roles []string `json:"roles"` // Assigned admin role names (e.g. SUPER_ADMIN)
+	Login                   string   `json:"login"`
+	Roles                   []string `json:"roles"`                            // Assigned admin role names (e.g. SUPER_ADMIN)
+	RoleAssignmentSource    string   `json:"role_assignment_source,omitempty"` // direct / group / mixed
+	HasActiveMFA            *bool    `json:"has_active_mfa,omitempty"`
+	HasPhishingResistantMFA *bool    `json:"has_phishing_resistant_mfa,omitempty"`
 
-	// Internal-level fields.
-	RoleAssignmentSource    string `json:"role_assignment_source,omitempty"` // direct / group / mixed
-	LastLoginAt             string `json:"last_login_at,omitempty"`
-	HasActiveMFA            *bool  `json:"has_active_mfa,omitempty"`
-	HasPhishingResistantMFA *bool  `json:"has_phishing_resistant_mfa,omitempty"`
+	// Internal-level field.
+	LastLoginAt string `json:"last_login_at,omitempty"`
 
 	factorsErr error
 }
