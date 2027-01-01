@@ -1,6 +1,6 @@
 {
   "name": "okta",
-  "recorded_at": "2026-12-01T06:28:14Z",
+  "recorded_at": "2027-01-01T06:19:01Z",
   "collector": "okta",
   "collector_version": "record",
   "config": {
@@ -31,7 +31,7 @@
           "999"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784401"
         ]
       },
       "body": {
@@ -60,7 +60,7 @@
           "299"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784402"
         ]
       },
       "body": [
@@ -103,7 +103,7 @@
           "created": "2026-10-19T19:22:16.000Z",
           "activated": "2026-10-19T19:22:16.000Z",
           "statusChanged": "2026-10-19T19:23:26.000Z",
-          "lastLogin": "2026-10-19T20:58:00.000Z",
+          "lastLogin": "2026-12-08T20:01:51.000Z",
           "lastUpdated": "2026-10-19T19:23:26.000Z",
           "passwordChanged": "2026-10-19T19:23:26.000Z",
           "type": {
@@ -136,7 +136,7 @@
           "created": "2026-10-19T20:01:52.000Z",
           "activated": "2026-10-19T20:01:52.000Z",
           "statusChanged": "2026-10-19T20:01:52.000Z",
-          "lastLogin": "2026-12-01T06:27:15.000Z",
+          "lastLogin": "2027-01-01T06:18:15.000Z",
           "lastUpdated": "2026-10-19T20:01:52.000Z",
           "passwordChanged": "2026-10-19T20:01:52.000Z",
           "type": {
@@ -169,7 +169,7 @@
           "created": "2026-10-19T20:01:52.000Z",
           "activated": "2026-10-19T20:01:52.000Z",
           "statusChanged": "2026-10-19T20:01:52.000Z",
-          "lastLogin": "2026-12-01T06:27:20.000Z",
+          "lastLogin": "2027-01-01T06:18:20.000Z",
           "lastUpdated": "2026-10-19T20:01:52.000Z",
           "passwordChanged": "2026-10-19T20:01:52.000Z",
           "type": {
@@ -202,7 +202,7 @@
           "created": "2026-10-19T20:01:52.000Z",
           "activated": "2026-10-19T20:01:52.000Z",
           "statusChanged": "2026-10-19T20:01:52.000Z",
-          "lastLogin": "2026-12-01T06:27:17.000Z",
+          "lastLogin": "2027-01-01T06:18:17.000Z",
           "lastUpdated": "2026-10-19T20:01:52.000Z",
           "passwordChanged": "2026-10-19T20:01:52.000Z",
           "type": {
@@ -235,7 +235,7 @@
           "created": "2026-10-19T20:01:53.000Z",
           "activated": "2026-10-19T20:01:54.000Z",
           "statusChanged": "2026-10-19T20:01:54.000Z",
-          "lastLogin": "2026-12-01T06:27:18.000Z",
+          "lastLogin": "2027-01-01T06:18:18.000Z",
           "lastUpdated": "2026-10-19T20:01:54.000Z",
           "passwordChanged": "2026-10-19T20:01:54.000Z",
           "type": {
@@ -268,7 +268,7 @@
           "created": "2026-10-19T20:17:23.000Z",
           "activated": "2026-10-19T20:17:24.000Z",
           "statusChanged": "2026-10-19T20:17:24.000Z",
-          "lastLogin": "2026-12-01T06:27:19.000Z",
+          "lastLogin": "2027-01-01T06:18:19.000Z",
           "lastUpdated": "2026-10-19T20:17:24.000Z",
           "passwordChanged": "2026-10-19T20:17:23.000Z",
           "type": {
@@ -412,7 +412,7 @@
           "298"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784402"
         ]
       },
       "body": []
@@ -433,7 +433,7 @@
           "297"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784402"
         ]
       },
       "body": [
@@ -481,7 +481,7 @@
           "vendorName": "FIDO",
           "status": "ACTIVE",
           "created": "2026-10-19T19:23:59.000Z",
-          "lastVerified": "2026-10-19T20:58:00.000Z",
+          "lastVerified": "2026-12-08T20:01:47.000Z",
           "lastUpdated": "2026-10-19T19:23:59.000Z",
           "profile": {
             "credentialId": "QfwTfcKpEiO17OwqjjjcGqSYfGvlXCJtZQ8",
@@ -537,7 +537,7 @@
           "296"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784402"
         ]
       },
       "body": [
@@ -598,7 +598,7 @@
           "295"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784402"
         ]
       },
       "body": [
@@ -657,7 +657,7 @@
           "294"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784402"
         ]
       },
       "body": []
@@ -678,7 +678,7 @@
           "293"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784402"
         ]
       },
       "body": [
@@ -784,7 +784,7 @@
           "292"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784402"
         ]
       },
       "body": [
@@ -845,7 +845,7 @@
           "291"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784402"
         ]
       },
       "body": []
@@ -866,7 +866,7 @@
           "290"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784402"
         ]
       },
       "body": []
@@ -887,7 +887,7 @@
           "289"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784402"
         ]
       },
       "body": []
@@ -911,7 +911,7 @@
           "49"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106559"
+          "1798784405"
         ]
       },
       "body": [
@@ -2202,7 +2202,7 @@
           "799"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106560"
+          "1798784406"
         ]
       },
       "body": {
@@ -2274,7 +2274,7 @@
           "288"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784402"
         ]
       },
       "body": [
@@ -2310,7 +2310,7 @@
           "287"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784402"
         ]
       },
       "body": [
@@ -2346,7 +2346,7 @@
           "286"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106555"
+          "1798784402"
         ]
       },
       "body": [
@@ -2385,7 +2385,7 @@
           "798"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106560"
+          "1798784406"
         ]
       },
       "body": {
@@ -2431,7 +2431,7 @@
           "499"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -2667,7 +2667,7 @@
           "498"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -2755,7 +2755,7 @@
           "497"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -2842,7 +2842,7 @@
           "496"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -2930,7 +2930,7 @@
           "495"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -3002,7 +3002,7 @@
           "494"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -3300,7 +3300,7 @@
           "493"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -3371,7 +3371,7 @@
           "492"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -3442,7 +3442,7 @@
           "491"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -3488,6 +3488,7 @@
       "operation": "okta.groups.users.list",
       "method": "GET",
       "url": "https://acme.okta.com/api/v1/groups/00g18wauji1Ap9AjS698/users?limit=200",
+      "times": 1,
       "status": 200,
       "header": {
         "Content-Type": [
@@ -3503,7 +3504,7 @@
           "249"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106563"
+          "1798784410"
         ]
       },
       "body": [
@@ -3513,7 +3514,7 @@
           "created": "2026-10-19T19:22:16.000Z",
           "activated": "2026-10-19T19:22:16.000Z",
           "statusChanged": "2026-10-19T19:23:26.000Z",
-          "lastLogin": "2026-10-19T20:58:00.000Z",
+          "lastLogin": "2026-12-08T20:01:51.000Z",
           "lastUpdated": "2026-10-19T19:23:26.000Z",
           "passwordChanged": "2026-10-19T19:23:26.000Z",
           "type": {
@@ -3579,7 +3580,7 @@
           "created": "2026-10-19T20:01:52.000Z",
           "activated": "2026-10-19T20:01:52.000Z",
           "statusChanged": "2026-10-19T20:01:52.000Z",
-          "lastLogin": "2026-12-01T06:27:15.000Z",
+          "lastLogin": "2027-01-01T06:18:15.000Z",
           "lastUpdated": "2026-10-19T20:01:52.000Z",
           "passwordChanged": "2026-10-19T20:01:52.000Z",
           "type": {
@@ -3645,7 +3646,7 @@
           "created": "2026-10-19T20:01:52.000Z",
           "activated": "2026-10-19T20:01:52.000Z",
           "statusChanged": "2026-10-19T20:01:52.000Z",
-          "lastLogin": "2026-12-01T06:27:20.000Z",
+          "lastLogin": "2027-01-01T06:18:20.000Z",
           "lastUpdated": "2026-10-19T20:01:52.000Z",
           "passwordChanged": "2026-10-19T20:01:52.000Z",
           "type": {
@@ -3744,7 +3745,7 @@
           "created": "2026-10-19T20:01:52.000Z",
           "activated": "2026-10-19T20:01:52.000Z",
           "statusChanged": "2026-10-19T20:01:52.000Z",
-          "lastLogin": "2026-12-01T06:27:17.000Z",
+          "lastLogin": "2027-01-01T06:18:17.000Z",
           "lastUpdated": "2026-10-19T20:01:52.000Z",
           "passwordChanged": "2026-10-19T20:01:52.000Z",
           "type": {
@@ -3777,7 +3778,7 @@
           "created": "2026-10-19T20:01:53.000Z",
           "activated": "2026-10-19T20:01:54.000Z",
           "statusChanged": "2026-10-19T20:01:54.000Z",
-          "lastLogin": "2026-12-01T06:27:18.000Z",
+          "lastLogin": "2027-01-01T06:18:18.000Z",
           "lastUpdated": "2026-10-19T20:01:54.000Z",
           "passwordChanged": "2026-10-19T20:01:54.000Z",
           "type": {
@@ -3810,7 +3811,7 @@
           "created": "2026-10-19T20:17:23.000Z",
           "activated": "2026-10-19T20:17:24.000Z",
           "statusChanged": "2026-10-19T20:17:24.000Z",
-          "lastLogin": "2026-12-01T06:27:19.000Z",
+          "lastLogin": "2027-01-01T06:18:19.000Z",
           "lastUpdated": "2026-10-19T20:17:24.000Z",
           "passwordChanged": "2026-10-19T20:17:23.000Z",
           "type": {
@@ -3843,6 +3844,7 @@
       "operation": "okta.groups.users.list",
       "method": "GET",
       "url": "https://acme.okta.com/api/v1/groups/00g18wcn8aesQdhkd698/users?limit=200",
+      "times": 1,
       "status": 200,
       "header": {
         "Content-Type": [
@@ -3858,7 +3860,7 @@
           "248"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106563"
+          "1798784410"
         ]
       },
       "body": [
@@ -3934,7 +3936,7 @@
           "created": "2026-10-19T20:01:52.000Z",
           "activated": "2026-10-19T20:01:52.000Z",
           "statusChanged": "2026-10-19T20:01:52.000Z",
-          "lastLogin": "2026-12-01T06:27:20.000Z",
+          "lastLogin": "2027-01-01T06:18:20.000Z",
           "lastUpdated": "2026-10-19T20:01:52.000Z",
           "passwordChanged": "2026-10-19T20:01:52.000Z",
           "type": {
@@ -4000,7 +4002,7 @@
           "created": "2026-10-19T20:01:52.000Z",
           "activated": "2026-10-19T20:01:52.000Z",
           "statusChanged": "2026-10-19T20:01:52.000Z",
-          "lastLogin": "2026-12-01T06:27:17.000Z",
+          "lastLogin": "2027-01-01T06:18:17.000Z",
           "lastUpdated": "2026-10-19T20:01:52.000Z",
           "passwordChanged": "2026-10-19T20:01:52.000Z",
           "type": {
@@ -4033,7 +4035,7 @@
           "created": "2026-10-19T20:17:23.000Z",
           "activated": "2026-10-19T20:17:24.000Z",
           "statusChanged": "2026-10-19T20:17:24.000Z",
-          "lastLogin": "2026-12-01T06:27:19.000Z",
+          "lastLogin": "2027-01-01T06:18:19.000Z",
           "lastUpdated": "2026-10-19T20:17:24.000Z",
           "passwordChanged": "2026-10-19T20:17:23.000Z",
           "type": {
@@ -4066,6 +4068,7 @@
       "operation": "okta.groups.users.list",
       "method": "GET",
       "url": "https://acme.okta.com/api/v1/groups/00g18wcnworp5elrS698/users?limit=200",
+      "times": 1,
       "status": 200,
       "header": {
         "Content-Type": [
@@ -4081,7 +4084,7 @@
           "247"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106563"
+          "1798784410"
         ]
       },
       "body": [
@@ -4091,7 +4094,7 @@
           "created": "2026-10-19T20:01:52.000Z",
           "activated": "2026-10-19T20:01:52.000Z",
           "statusChanged": "2026-10-19T20:01:52.000Z",
-          "lastLogin": "2026-12-01T06:27:15.000Z",
+          "lastLogin": "2027-01-01T06:18:15.000Z",
           "lastUpdated": "2026-10-19T20:01:52.000Z",
           "passwordChanged": "2026-10-19T20:01:52.000Z",
           "type": {
@@ -4157,7 +4160,7 @@
           "created": "2026-10-19T20:01:53.000Z",
           "activated": "2026-10-19T20:01:54.000Z",
           "statusChanged": "2026-10-19T20:01:54.000Z",
-          "lastLogin": "2026-12-01T06:27:18.000Z",
+          "lastLogin": "2027-01-01T06:18:18.000Z",
           "lastUpdated": "2026-10-19T20:01:54.000Z",
           "passwordChanged": "2026-10-19T20:01:54.000Z",
           "type": {
@@ -4205,7 +4208,7 @@
           "490"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -4259,7 +4262,7 @@
           "489"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -4328,7 +4331,7 @@
           "49"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106565"
+          "1798784411"
         ]
       },
       "body": []
@@ -4349,7 +4352,7 @@
           "488"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -4661,7 +4664,7 @@
           "246"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106563"
+          "1798784410"
         ]
       },
       "body": [
@@ -4869,7 +4872,7 @@
           "_embedded": {
             "stats": {
               "usersCount": 2,
-              "appsCount": 1,
+              "appsCount": 0,
               "groupPushMappingsCount": 0,
               "hasAdminPrivilege": true,
               "_links": {
@@ -4903,6 +4906,823 @@
       ]
     },
     {
+      "operation": "okta.groups.users.list",
+      "method": "GET",
+      "url": "https://acme.okta.com/api/v1/groups/00g18wauji1Ap9AjS698/users?limit=200",
+      "status": 200,
+      "header": {
+        "Content-Type": [
+          "application/json"
+        ],
+        "Link": [
+          "<https://acme.okta.com/api/v1/groups/00g18wauji1Ap9AjS698/users?limit=200>; rel=\"self\""
+        ],
+        "X-Rate-Limit-Limit": [
+          "250"
+        ],
+        "X-Rate-Limit-Remaining": [
+          "245"
+        ],
+        "X-Rate-Limit-Reset": [
+          "1798784410"
+        ]
+      },
+      "body": [
+        {
+          "id": "00u18wb195hYIF8sY698",
+          "status": "ACTIVE",
+          "created": "2026-10-19T19:22:16.000Z",
+          "activated": "2026-10-19T19:22:16.000Z",
+          "statusChanged": "2026-10-19T19:23:26.000Z",
+          "lastLogin": "2026-12-08T20:01:51.000Z",
+          "lastUpdated": "2026-10-19T19:23:26.000Z",
+          "passwordChanged": "2026-10-19T19:23:26.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Epack",
+            "lastName": "Sandbox",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user2@example.com",
+            "email": "user2@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wb195hYIF8sY698"
+            }
+          }
+        },
+        {
+          "id": "00u18wchux0dkMDHv698",
+          "status": "STAGED",
+          "created": "2026-10-19T20:01:52.000Z",
+          "activated": null,
+          "statusChanged": null,
+          "lastLogin": null,
+          "lastUpdated": "2026-10-19T20:01:52.000Z",
+          "passwordChanged": null,
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "Service Staged",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "userType": "Service account",
+            "login": "user1@example.com",
+            "email": "user1@example.com"
+          },
+          "credentials": {
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wchux0dkMDHv698"
+            }
+          }
+        },
+        {
+          "id": "00u18wcj4bv7hRzcw698",
+          "status": "ACTIVE",
+          "created": "2026-10-19T20:01:52.000Z",
+          "activated": "2026-10-19T20:01:52.000Z",
+          "statusChanged": "2026-10-19T20:01:52.000Z",
+          "lastLogin": "2027-01-01T06:18:15.000Z",
+          "lastUpdated": "2026-10-19T20:01:52.000Z",
+          "passwordChanged": "2026-10-19T20:01:52.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "Admin TOTP",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user3@example.com",
+            "email": "user3@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wcj4bv7hRzcw698"
+            }
+          }
+        },
+        {
+          "id": "00u18wckut4xpkxmK698",
+          "status": "LOCKED_OUT",
+          "created": "2026-10-19T20:01:53.000Z",
+          "activated": "2026-10-19T20:01:53.000Z",
+          "statusChanged": "2026-10-19T20:48:15.000Z",
+          "lastLogin": null,
+          "lastUpdated": "2026-10-19T20:48:15.000Z",
+          "passwordChanged": "2026-10-19T20:01:53.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "User Locked",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user9@example.com",
+            "email": "user9@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wckut4xpkxmK698"
+            }
+          }
+        },
+        {
+          "id": "00u18wckvq67CD06I698",
+          "status": "ACTIVE",
+          "created": "2026-10-19T20:01:52.000Z",
+          "activated": "2026-10-19T20:01:52.000Z",
+          "statusChanged": "2026-10-19T20:01:52.000Z",
+          "lastLogin": "2027-01-01T06:18:20.000Z",
+          "lastUpdated": "2026-10-19T20:01:52.000Z",
+          "passwordChanged": "2026-10-19T20:01:52.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "User Email",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user4@example.com",
+            "email": "user4@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wckvq67CD06I698"
+            }
+          }
+        },
+        {
+          "id": "00u18wclmpqWi8Xd5698",
+          "status": "SUSPENDED",
+          "created": "2026-10-19T20:01:52.000Z",
+          "activated": "2026-10-19T20:01:53.000Z",
+          "statusChanged": "2026-10-19T20:01:53.000Z",
+          "lastLogin": null,
+          "lastUpdated": "2026-10-19T20:01:53.000Z",
+          "passwordChanged": "2026-10-19T20:01:53.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "Admin Suspended",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user10@example.com",
+            "email": "user10@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wclmpqWi8Xd5698"
+            }
+          }
+        },
+        {
+          "id": "00u18wcnl9ys0V2ra698",
+          "status": "PASSWORD_EXPIRED",
+          "created": "2026-10-19T20:01:52.000Z",
+          "activated": "2026-10-19T20:01:53.000Z",
+          "statusChanged": "2026-10-19T20:01:53.000Z",
+          "lastLogin": null,
+          "lastUpdated": "2026-10-19T20:01:53.000Z",
+          "passwordChanged": "2026-10-19T20:01:52.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "User Expired",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user8@example.com",
+            "email": "user8@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wcnl9ys0V2ra698"
+            }
+          }
+        },
+        {
+          "id": "00u18wcnxhshCZx9l698",
+          "status": "ACTIVE",
+          "created": "2026-10-19T20:01:52.000Z",
+          "activated": "2026-10-19T20:01:52.000Z",
+          "statusChanged": "2026-10-19T20:01:52.000Z",
+          "lastLogin": "2027-01-01T06:18:17.000Z",
+          "lastUpdated": "2026-10-19T20:01:52.000Z",
+          "passwordChanged": "2026-10-19T20:01:52.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "Admin Read-Only",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user5@example.com",
+            "email": "user5@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wcnxhshCZx9l698"
+            }
+          }
+        },
+        {
+          "id": "00u18wcnz24ZhuMuW698",
+          "status": "ACTIVE",
+          "created": "2026-10-19T20:01:53.000Z",
+          "activated": "2026-10-19T20:01:54.000Z",
+          "statusChanged": "2026-10-19T20:01:54.000Z",
+          "lastLogin": "2027-01-01T06:18:18.000Z",
+          "lastUpdated": "2026-10-19T20:01:54.000Z",
+          "passwordChanged": "2026-10-19T20:01:54.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "User TOTP",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user6@example.com",
+            "email": "user6@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wcnz24ZhuMuW698"
+            }
+          }
+        },
+        {
+          "id": "00u18wd673qOR6jwm698",
+          "status": "ACTIVE",
+          "created": "2026-10-19T20:17:23.000Z",
+          "activated": "2026-10-19T20:17:24.000Z",
+          "statusChanged": "2026-10-19T20:17:24.000Z",
+          "lastLogin": "2027-01-01T06:18:19.000Z",
+          "lastUpdated": "2026-10-19T20:17:24.000Z",
+          "passwordChanged": "2026-10-19T20:17:23.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "User OTP",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user7@example.com",
+            "email": "user7@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wd673qOR6jwm698"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "operation": "okta.groups.users.list",
+      "method": "GET",
+      "url": "https://acme.okta.com/api/v1/groups/00g18wcn8aesQdhkd698/users?limit=200",
+      "status": 200,
+      "header": {
+        "Content-Type": [
+          "application/json"
+        ],
+        "Link": [
+          "<https://acme.okta.com/api/v1/groups/00g18wcn8aesQdhkd698/users?limit=200>; rel=\"self\""
+        ],
+        "X-Rate-Limit-Limit": [
+          "250"
+        ],
+        "X-Rate-Limit-Remaining": [
+          "244"
+        ],
+        "X-Rate-Limit-Reset": [
+          "1798784410"
+        ]
+      },
+      "body": [
+        {
+          "id": "00u18wchux0dkMDHv698",
+          "status": "STAGED",
+          "created": "2026-10-19T20:01:52.000Z",
+          "activated": null,
+          "statusChanged": null,
+          "lastLogin": null,
+          "lastUpdated": "2026-10-19T20:01:52.000Z",
+          "passwordChanged": null,
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "Service Staged",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "userType": "Service account",
+            "login": "user1@example.com",
+            "email": "user1@example.com"
+          },
+          "credentials": {
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wchux0dkMDHv698"
+            }
+          }
+        },
+        {
+          "id": "00u18wckut4xpkxmK698",
+          "status": "LOCKED_OUT",
+          "created": "2026-10-19T20:01:53.000Z",
+          "activated": "2026-10-19T20:01:53.000Z",
+          "statusChanged": "2026-10-19T20:48:15.000Z",
+          "lastLogin": null,
+          "lastUpdated": "2026-10-19T20:48:15.000Z",
+          "passwordChanged": "2026-10-19T20:01:53.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "User Locked",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user9@example.com",
+            "email": "user9@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wckut4xpkxmK698"
+            }
+          }
+        },
+        {
+          "id": "00u18wckvq67CD06I698",
+          "status": "ACTIVE",
+          "created": "2026-10-19T20:01:52.000Z",
+          "activated": "2026-10-19T20:01:52.000Z",
+          "statusChanged": "2026-10-19T20:01:52.000Z",
+          "lastLogin": "2027-01-01T06:18:20.000Z",
+          "lastUpdated": "2026-10-19T20:01:52.000Z",
+          "passwordChanged": "2026-10-19T20:01:52.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "User Email",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user4@example.com",
+            "email": "user4@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wckvq67CD06I698"
+            }
+          }
+        },
+        {
+          "id": "00u18wclmpqWi8Xd5698",
+          "status": "SUSPENDED",
+          "created": "2026-10-19T20:01:52.000Z",
+          "activated": "2026-10-19T20:01:53.000Z",
+          "statusChanged": "2026-10-19T20:01:53.000Z",
+          "lastLogin": null,
+          "lastUpdated": "2026-10-19T20:01:53.000Z",
+          "passwordChanged": "2026-10-19T20:01:53.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "Admin Suspended",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user10@example.com",
+            "email": "user10@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wclmpqWi8Xd5698"
+            }
+          }
+        },
+        {
+          "id": "00u18wcnxhshCZx9l698",
+          "status": "ACTIVE",
+          "created": "2026-10-19T20:01:52.000Z",
+          "activated": "2026-10-19T20:01:52.000Z",
+          "statusChanged": "2026-10-19T20:01:52.000Z",
+          "lastLogin": "2027-01-01T06:18:17.000Z",
+          "lastUpdated": "2026-10-19T20:01:52.000Z",
+          "passwordChanged": "2026-10-19T20:01:52.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "Admin Read-Only",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user5@example.com",
+            "email": "user5@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wcnxhshCZx9l698"
+            }
+          }
+        },
+        {
+          "id": "00u18wd673qOR6jwm698",
+          "status": "ACTIVE",
+          "created": "2026-10-19T20:17:23.000Z",
+          "activated": "2026-10-19T20:17:24.000Z",
+          "statusChanged": "2026-10-19T20:17:24.000Z",
+          "lastLogin": "2027-01-01T06:18:19.000Z",
+          "lastUpdated": "2026-10-19T20:17:24.000Z",
+          "passwordChanged": "2026-10-19T20:17:23.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "User OTP",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user7@example.com",
+            "email": "user7@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wd673qOR6jwm698"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "operation": "okta.groups.users.list",
+      "method": "GET",
+      "url": "https://acme.okta.com/api/v1/groups/00g18wcnworp5elrS698/users?limit=200",
+      "status": 200,
+      "header": {
+        "Content-Type": [
+          "application/json"
+        ],
+        "Link": [
+          "<https://acme.okta.com/api/v1/groups/00g18wcnworp5elrS698/users?limit=200>; rel=\"self\""
+        ],
+        "X-Rate-Limit-Limit": [
+          "250"
+        ],
+        "X-Rate-Limit-Remaining": [
+          "243"
+        ],
+        "X-Rate-Limit-Reset": [
+          "1798784410"
+        ]
+      },
+      "body": [
+        {
+          "id": "00u18wcj4bv7hRzcw698",
+          "status": "ACTIVE",
+          "created": "2026-10-19T20:01:52.000Z",
+          "activated": "2026-10-19T20:01:52.000Z",
+          "statusChanged": "2026-10-19T20:01:52.000Z",
+          "lastLogin": "2027-01-01T06:18:15.000Z",
+          "lastUpdated": "2026-10-19T20:01:52.000Z",
+          "passwordChanged": "2026-10-19T20:01:52.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "Admin TOTP",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user3@example.com",
+            "email": "user3@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wcj4bv7hRzcw698"
+            }
+          }
+        },
+        {
+          "id": "00u18wcnl9ys0V2ra698",
+          "status": "PASSWORD_EXPIRED",
+          "created": "2026-10-19T20:01:52.000Z",
+          "activated": "2026-10-19T20:01:53.000Z",
+          "statusChanged": "2026-10-19T20:01:53.000Z",
+          "lastLogin": null,
+          "lastUpdated": "2026-10-19T20:01:53.000Z",
+          "passwordChanged": "2026-10-19T20:01:52.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "User Expired",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user8@example.com",
+            "email": "user8@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wcnl9ys0V2ra698"
+            }
+          }
+        },
+        {
+          "id": "00u18wcnz24ZhuMuW698",
+          "status": "ACTIVE",
+          "created": "2026-10-19T20:01:53.000Z",
+          "activated": "2026-10-19T20:01:54.000Z",
+          "statusChanged": "2026-10-19T20:01:54.000Z",
+          "lastLogin": "2027-01-01T06:18:18.000Z",
+          "lastUpdated": "2026-10-19T20:01:54.000Z",
+          "passwordChanged": "2026-10-19T20:01:54.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "User TOTP",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user6@example.com",
+            "email": "user6@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wcnz24ZhuMuW698"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "operation": "okta.groups.users.list",
+      "method": "GET",
+      "url": "https://acme.okta.com/api/v1/groups/00g18wcj7hnaMNCtg698/users?limit=200",
+      "status": 200,
+      "header": {
+        "Content-Type": [
+          "application/json"
+        ],
+        "Link": [
+          "<https://acme.okta.com/api/v1/groups/00g18wcj7hnaMNCtg698/users?limit=200>; rel=\"self\""
+        ],
+        "X-Rate-Limit-Limit": [
+          "250"
+        ],
+        "X-Rate-Limit-Remaining": [
+          "242"
+        ],
+        "X-Rate-Limit-Reset": [
+          "1798784410"
+        ]
+      },
+      "body": [
+        {
+          "id": "00u18wclmpqWi8Xd5698",
+          "status": "SUSPENDED",
+          "created": "2026-10-19T20:01:52.000Z",
+          "activated": "2026-10-19T20:01:53.000Z",
+          "statusChanged": "2026-10-19T20:01:53.000Z",
+          "lastLogin": null,
+          "lastUpdated": "2026-10-19T20:01:53.000Z",
+          "passwordChanged": "2026-10-19T20:01:53.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "Admin Suspended",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user10@example.com",
+            "email": "user10@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wclmpqWi8Xd5698"
+            }
+          }
+        },
+        {
+          "id": "00u18wcnxhshCZx9l698",
+          "status": "ACTIVE",
+          "created": "2026-10-19T20:01:52.000Z",
+          "activated": "2026-10-19T20:01:52.000Z",
+          "statusChanged": "2026-10-19T20:01:52.000Z",
+          "lastLogin": "2027-01-01T06:18:17.000Z",
+          "lastUpdated": "2026-10-19T20:01:52.000Z",
+          "passwordChanged": "2026-10-19T20:01:52.000Z",
+          "type": {
+            "id": "oty18waujibTdA6iX698"
+          },
+          "profile": {
+            "firstName": "Sandbox",
+            "lastName": "Admin Read-Only",
+            "mobilePhone": null,
+            "secondEmail": null,
+            "login": "user5@example.com",
+            "email": "user5@example.com"
+          },
+          "credentials": {
+            "password": {},
+            "provider": {
+              "type": "OKTA",
+              "name": "OKTA"
+            }
+          },
+          "_links": {
+            "self": {
+              "href": "https://acme.okta.com/api/v1/users/00u18wcnxhshCZx9l698"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "operation": "okta.groups.users.list",
+      "method": "GET",
+      "url": "https://acme.okta.com/api/v1/groups/00g18wauji2W26K4J698/users?limit=200",
+      "status": 200,
+      "header": {
+        "Content-Type": [
+          "application/json"
+        ],
+        "Link": [
+          "<https://acme.okta.com/api/v1/groups/00g18wauji2W26K4J698/users?limit=200>; rel=\"self\""
+        ],
+        "X-Rate-Limit-Limit": [
+          "250"
+        ],
+        "X-Rate-Limit-Remaining": [
+          "241"
+        ],
+        "X-Rate-Limit-Reset": [
+          "1798784410"
+        ]
+      },
+      "body": []
+    },
+    {
       "operation": "okta.zones.list",
       "method": "GET",
       "url": "https://acme.okta.com/api/v1/zones?limit=200",
@@ -4921,7 +5741,7 @@
           "487"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -5165,7 +5985,7 @@
           "486"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": []
@@ -5186,7 +6006,7 @@
           "485"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": []
@@ -5207,7 +6027,7 @@
           "484"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": []
@@ -5228,7 +6048,7 @@
           "483"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": []
@@ -5236,14 +6056,14 @@
     {
       "operation": "okta.logs.list",
       "method": "GET",
-      "url": "https://acme.okta.com/api/v1/logs?filter=eventType+eq+%22application.lifecycle.create%22+or+eventType+eq+%22application.lifecycle.update%22+or+eventType+eq+%22application.lifecycle.delete%22+or+eventType+eq+%22application.user_membership.add%22+or+eventType+eq+%22application.user_membership.remove%22+or+eventType+eq+%22app.oauth2.as.consent.grant%22+or+eventType+eq+%22group.lifecycle.create%22+or+eventType+eq+%22group.lifecycle.delete%22+or+eventType+eq+%22group.user_membership.add%22+or+eventType+eq+%22group.user_membership.remove%22+or+eventType+eq+%22user.account.privilege.grant%22+or+eventType+eq+%22user.account.privilege.revoke%22+or+eventType+eq+%22group.privilege.grant%22+or+eventType+eq+%22group.privilege.revoke%22+or+eventType+eq+%22policy.lifecycle.create%22+or+eventType+eq+%22policy.lifecycle.update%22+or+eventType+eq+%22policy.lifecycle.delete%22+or+eventType+eq+%22policy.rule.add%22+or+eventType+eq+%22policy.rule.update%22+or+eventType+eq+%22policy.rule.delete%22+or+eventType+eq+%22zone.create%22+or+eventType+eq+%22zone.update%22+or+eventType+eq+%22zone.delete%22+or+eventType+eq+%22security.threat.detected%22+or+eventType+eq+%22system.api_token.create%22+or+eventType+eq+%22system.api_token.revoke%22+or+eventType+eq+%22user.account.lock%22+or+eventType+eq+%22user.account.unlock%22+or+eventType+eq+%22user.lifecycle.create%22+or+eventType+eq+%22user.lifecycle.activate%22+or+eventType+eq+%22user.lifecycle.suspend%22+or+eventType+eq+%22user.lifecycle.unsuspend%22+or+eventType+eq+%22user.lifecycle.delete.initiated%22+or+eventType+eq+%22user.account.update_password%22+or+eventType+eq+%22user.mfa.factor.activate%22+or+eventType+eq+%22user.mfa.factor.deactivate%22+or+eventType+eq+%22user.mfa.factor.reset_all%22+or+eventType+eq+%22user.session.start%22+or+eventType+eq+%22user.session.access_admin_app%22&limit=200&since=2026-11-24T06%3A28%3A14Z&sortOrder=DESCENDING",
+      "url": "https://acme.okta.com/api/v1/logs?filter=eventType+eq+%22application.lifecycle.create%22+or+eventType+eq+%22application.lifecycle.update%22+or+eventType+eq+%22application.lifecycle.delete%22+or+eventType+eq+%22application.user_membership.add%22+or+eventType+eq+%22application.user_membership.remove%22+or+eventType+eq+%22app.oauth2.as.consent.grant%22+or+eventType+eq+%22group.lifecycle.create%22+or+eventType+eq+%22group.lifecycle.delete%22+or+eventType+eq+%22group.user_membership.add%22+or+eventType+eq+%22group.user_membership.remove%22+or+eventType+eq+%22user.account.privilege.grant%22+or+eventType+eq+%22user.account.privilege.revoke%22+or+eventType+eq+%22group.privilege.grant%22+or+eventType+eq+%22group.privilege.revoke%22+or+eventType+eq+%22policy.lifecycle.create%22+or+eventType+eq+%22policy.lifecycle.update%22+or+eventType+eq+%22policy.lifecycle.delete%22+or+eventType+eq+%22policy.rule.add%22+or+eventType+eq+%22policy.rule.update%22+or+eventType+eq+%22policy.rule.delete%22+or+eventType+eq+%22zone.create%22+or+eventType+eq+%22zone.update%22+or+eventType+eq+%22zone.delete%22+or+eventType+eq+%22security.threat.detected%22+or+eventType+eq+%22system.api_token.create%22+or+eventType+eq+%22system.api_token.revoke%22+or+eventType+eq+%22user.account.lock%22+or+eventType+eq+%22user.account.unlock%22+or+eventType+eq+%22user.lifecycle.create%22+or+eventType+eq+%22user.lifecycle.activate%22+or+eventType+eq+%22user.lifecycle.suspend%22+or+eventType+eq+%22user.lifecycle.unsuspend%22+or+eventType+eq+%22user.lifecycle.delete.initiated%22+or+eventType+eq+%22user.account.update_password%22+or+eventType+eq+%22user.mfa.factor.activate%22+or+eventType+eq+%22user.mfa.factor.deactivate%22+or+eventType+eq+%22user.mfa.factor.reset_all%22+or+eventType+eq+%22user.session.start%22+or+eventType+eq+%22user.session.access_admin_app%22&limit=200&since=2026-12-25T06%3A19%3A01Z&sortOrder=DESCENDING",
       "status": 200,
       "header": {
         "Content-Type": [
           "application/json"
         ],
         "Link": [
-          "<https://acme.okta.com/api/v1/logs?since=2026-11-24T06%3A28%3A14Z&limit=200&sortOrder=DESCENDING&filter=eventType+eq+%22application.lifecycle.create%22+or+eventType+eq+%22application.lifecycle.update%22+or+eventType+eq+%22application.lifecycle.delete%22+or+eventType+eq+%22application.user_membership.add%22+or+eventType+eq+%22application.user_membership.remove%22+or+eventType+eq+%22app.oauth2.as.consent.grant%22+or+eventType+eq+%22group.lifecycle.create%22+or+eventType+eq+%22group.lifecycle.delete%22+or+eventType+eq+%22group.user_membership.add%22+or+eventType+eq+%22group.user_membership.remove%22+or+eventType+eq+%22user.account.privilege.grant%22+or+eventType+eq+%22user.account.privilege.revoke%22+or+eventType+eq+%22group.privilege.grant%22+or+eventType+eq+%22group.privilege.revoke%22+or+eventType+eq+%22policy.lifecycle.create%22+or+eventType+eq+%22policy.lifecycle.update%22+or+eventType+eq+%22policy.lifecycle.delete%22+or+eventType+eq+%22policy.rule.add%22+or+eventType+eq+%22policy.rule.update%22+or+eventType+eq+%22policy.rule.delete%22+or+eventType+eq+%22zone.create%22+or+eventType+eq+%22zone.update%22+or+eventType+eq+%22zone.delete%22+or+eventType+eq+%22security.threat.detected%22+or+eventType+eq+%22system.api_token.create%22+or+eventType+eq+%22system.api_token.revoke%22+or+eventType+eq+%22user.account.lock%22+or+eventType+eq+%22user.account.unlock%22+or+eventType+eq+%22user.lifecycle.create%22+or+eventType+eq+%22user.lifecycle.activate%22+or+eventType+eq+%22user.lifecycle.suspend%22+or+eventType+eq+%22user.lifecycle.unsuspend%22+or+eventType+eq+%22user.lifecycle.delete.initiated%22+or+eventType+eq+%22user.account.update_password%22+or+eventType+eq+%22user.mfa.factor.activate%22+or+eventType+eq+%22user.mfa.factor.deactivate%22+or+eventType+eq+%22user.mfa.factor.reset_all%22+or+eventType+eq+%22user.session.start%22+or+eventType+eq+%22user.session.access_admin_app%22>; rel=\"self\""
+          "<https://acme.okta.com/api/v1/logs?since=2026-12-25T06%3A19%3A01Z&limit=200&sortOrder=DESCENDING&filter=eventType+eq+%22application.lifecycle.create%22+or+eventType+eq+%22application.lifecycle.update%22+or+eventType+eq+%22application.lifecycle.delete%22+or+eventType+eq+%22application.user_membership.add%22+or+eventType+eq+%22application.user_membership.remove%22+or+eventType+eq+%22app.oauth2.as.consent.grant%22+or+eventType+eq+%22group.lifecycle.create%22+or+eventType+eq+%22group.lifecycle.delete%22+or+eventType+eq+%22group.user_membership.add%22+or+eventType+eq+%22group.user_membership.remove%22+or+eventType+eq+%22user.account.privilege.grant%22+or+eventType+eq+%22user.account.privilege.revoke%22+or+eventType+eq+%22group.privilege.grant%22+or+eventType+eq+%22group.privilege.revoke%22+or+eventType+eq+%22policy.lifecycle.create%22+or+eventType+eq+%22policy.lifecycle.update%22+or+eventType+eq+%22policy.lifecycle.delete%22+or+eventType+eq+%22policy.rule.add%22+or+eventType+eq+%22policy.rule.update%22+or+eventType+eq+%22policy.rule.delete%22+or+eventType+eq+%22zone.create%22+or+eventType+eq+%22zone.update%22+or+eventType+eq+%22zone.delete%22+or+eventType+eq+%22security.threat.detected%22+or+eventType+eq+%22system.api_token.create%22+or+eventType+eq+%22system.api_token.revoke%22+or+eventType+eq+%22user.account.lock%22+or+eventType+eq+%22user.account.unlock%22+or+eventType+eq+%22user.lifecycle.create%22+or+eventType+eq+%22user.lifecycle.activate%22+or+eventType+eq+%22user.lifecycle.suspend%22+or+eventType+eq+%22user.lifecycle.unsuspend%22+or+eventType+eq+%22user.lifecycle.delete.initiated%22+or+eventType+eq+%22user.account.update_password%22+or+eventType+eq+%22user.mfa.factor.activate%22+or+eventType+eq+%22user.mfa.factor.deactivate%22+or+eventType+eq+%22user.mfa.factor.reset_all%22+or+eventType+eq+%22user.session.start%22+or+eventType+eq+%22user.session.access_admin_app%22>; rel=\"self\""
         ],
         "X-Rate-Limit-Limit": [
           "60"
@@ -5252,7 +6072,7 @@
           "59"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106567"
+          "1798784414"
         ]
       },
       "body": [
@@ -5284,8 +6104,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102KuhdSPUBRKGI7xHgRyHGLQ",
-            "externalSessionId": "102KuhdSPUBRKGI7xHgRyHGLQ"
+            "rootSessionId": "102CFglzuW8ROaqQ1nYAlAIyA",
+            "externalSessionId": "102CFglzuW8ROaqQ1nYAlAIyA"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -5293,7 +6113,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-12-01T06:27:20.949Z",
+          "published": "2027-01-01T06:18:20.604Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -5301,7 +6121,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "ed23da46fe2e6f602ab178ddf0cbba82",
+            "id": "a6b772d3a0f1a31301ad39b9e54e0ffa",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000001",
@@ -5347,8 +6167,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102fvuC3l7jS0CkbWrC3D7wZg",
-            "externalSessionId": "102fvuC3l7jS0CkbWrC3D7wZg"
+            "rootSessionId": "102tPYgPnOHRvWkOak0CxgtXw",
+            "externalSessionId": "102tPYgPnOHRvWkOak0CxgtXw"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -5356,7 +6176,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-12-01T06:27:19.954Z",
+          "published": "2027-01-01T06:18:19.709Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -5364,7 +6184,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "22e16737c12a382a38c2f0f63a1f1b42",
+            "id": "18d595f7cd059637c9c3542bb184dd4d",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000002",
@@ -5410,8 +6230,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102qQs25_3vTHSm8hKOrh9YMw",
-            "externalSessionId": "102qQs25_3vTHSm8hKOrh9YMw"
+            "rootSessionId": "102M8IoarrsRT2wvdQN3UeNIQ",
+            "externalSessionId": "102M8IoarrsRT2wvdQN3UeNIQ"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -5419,7 +6239,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-12-01T06:27:18.214Z",
+          "published": "2027-01-01T06:18:18.193Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -5427,7 +6247,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "c40dbae47f60717ce71e7fc7212491e4",
+            "id": "05f5571a817cc9f5e0ddfeba726b442f",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000003",
@@ -5473,8 +6293,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102yWFZubZrRda8SBD4N8iu1A",
-            "externalSessionId": "102yWFZubZrRda8SBD4N8iu1A"
+            "rootSessionId": "102Cnho9AWCR56tAL2ESWTfrg",
+            "externalSessionId": "102Cnho9AWCR56tAL2ESWTfrg"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -5482,7 +6302,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-12-01T06:27:17.232Z",
+          "published": "2027-01-01T06:18:17.230Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -5490,7 +6310,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "ece9ede5b5dc8002953019251b4e8736",
+            "id": "3d5140cae8bc8b17bf33942eedaec606",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000004",
@@ -5536,8 +6356,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102JOGNPni0Sq6aSPYsNZnJkA",
-            "externalSessionId": "102JOGNPni0Sq6aSPYsNZnJkA"
+            "rootSessionId": "10274pSMjuwS6uwCAL9O703IQ",
+            "externalSessionId": "10274pSMjuwS6uwCAL9O703IQ"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -5545,7 +6365,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-12-01T06:27:15.446Z",
+          "published": "2027-01-01T06:18:15.600Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -5553,7 +6373,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "1163bd08e7548f1578ba003bc73c7042",
+            "id": "e1d07170fc9e3c6c46e091e60cf3d4fc",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000005",
@@ -5599,8 +6419,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102JJLA_4s7TEON51L-IYz4Bg",
-            "externalSessionId": "102JJLA_4s7TEON51L-IYz4Bg"
+            "rootSessionId": "102BncWP5TyTRelE2OC5Wq3zw",
+            "externalSessionId": "102BncWP5TyTRelE2OC5Wq3zw"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -5608,7 +6428,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-12-01T05:10:48.618Z",
+          "published": "2027-01-01T05:08:17.174Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -5616,7 +6436,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "66e9d5a81a7e38c449cca564c9556839",
+            "id": "a54c00c66351d80753de42ecf2fbdb0d",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000006",
@@ -5662,8 +6482,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "1023NqfLWhWS2KQpAsbcNP6oQ",
-            "externalSessionId": "1023NqfLWhWS2KQpAsbcNP6oQ"
+            "rootSessionId": "102AjN1AUMrSyuD1sIJDRcVIQ",
+            "externalSessionId": "102AjN1AUMrSyuD1sIJDRcVIQ"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -5671,7 +6491,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-12-01T05:10:47.673Z",
+          "published": "2027-01-01T05:08:16.415Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -5679,7 +6499,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "8051aad2a8fb4f356a1e01ee6436e6d0",
+            "id": "bbd218ff292213fb54b0afee86ec8216",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000007",
@@ -5725,8 +6545,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102D5jUiZoDQx-VISQW5L9Twg",
-            "externalSessionId": "102D5jUiZoDQx-VISQW5L9Twg"
+            "rootSessionId": "102fKQtU4glSiugfuZ-HeJQMQ",
+            "externalSessionId": "102fKQtU4glSiugfuZ-HeJQMQ"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -5734,7 +6554,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-12-01T05:10:45.964Z",
+          "published": "2027-01-01T05:08:15.123Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -5742,7 +6562,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "7886c47207caaad4751958caf49c8b82",
+            "id": "3979c740d47a0c3e815594bdf4602347",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000008",
@@ -5788,8 +6608,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102hyZE-noCSnili_6ldnZkwA",
-            "externalSessionId": "102hyZE-noCSnili_6ldnZkwA"
+            "rootSessionId": "102Lywl-iSYQ16B-Zyq9pyvxA",
+            "externalSessionId": "102Lywl-iSYQ16B-Zyq9pyvxA"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -5797,7 +6617,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-12-01T05:10:45.007Z",
+          "published": "2027-01-01T05:08:14.354Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -5805,7 +6625,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "dd3f21ea185aa1689ac0842f4c3f8017",
+            "id": "89d28315f59b4f53c4f3dfc464bee9b0",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000009",
@@ -5851,8 +6671,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102aYBZ4H7VSTmdCGXxGZK45A",
-            "externalSessionId": "102aYBZ4H7VSTmdCGXxGZK45A"
+            "rootSessionId": "102DXHb4FNSQIu4kCbILesZiA",
+            "externalSessionId": "102DXHb4FNSQIu4kCbILesZiA"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -5860,7 +6680,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-12-01T05:10:43.364Z",
+          "published": "2027-01-01T05:08:13.012Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -5868,7 +6688,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "7426ce5394d2487ec6a6fca0a3163bb5",
+            "id": "52df90dd80d491049be52201a38afed9",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000010",
@@ -5914,8 +6734,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102SXXIevH2ThqjetUTDocn9w",
-            "externalSessionId": "102SXXIevH2ThqjetUTDocn9w"
+            "rootSessionId": "102vUuVqaRdTsC1FxNlBO-6LQ",
+            "externalSessionId": "102vUuVqaRdTsC1FxNlBO-6LQ"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -5923,7 +6743,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-30T05:09:52.415Z",
+          "published": "2026-12-31T05:07:56.099Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -5931,7 +6751,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "66d5dbef08127cb58d494c7640212ff5",
+            "id": "bad41291dd74353dd6ee40ef52b574a0",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000011",
@@ -5977,8 +6797,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102Nncqxa4wTa2I8fMgzNAI1A",
-            "externalSessionId": "102Nncqxa4wTa2I8fMgzNAI1A"
+            "rootSessionId": "102_WPUOx71RGumoewga0B7ZQ",
+            "externalSessionId": "102_WPUOx71RGumoewga0B7ZQ"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -5986,7 +6806,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-30T05:09:51.516Z",
+          "published": "2026-12-31T05:07:55.561Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -5994,7 +6814,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "9f24158d4b9abc67e9d94e89dc9d0667",
+            "id": "4129db061aad64ab3efc5fdd371a7c87",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000012",
@@ -6040,8 +6860,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102h_0ZVWHdRZiKkuXSqu_CLA",
-            "externalSessionId": "102h_0ZVWHdRZiKkuXSqu_CLA"
+            "rootSessionId": "102XSt-k6BfTHeZsneKLGALcg",
+            "externalSessionId": "102XSt-k6BfTHeZsneKLGALcg"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6049,7 +6869,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-30T05:09:49.914Z",
+          "published": "2026-12-31T05:07:54.814Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6057,7 +6877,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "28741682311156fadf8827657e4b5d38",
+            "id": "8c1fc2b8f90650b158f2803904424327",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000013",
@@ -6103,8 +6923,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102w2-9j8NERh2wzVNHArMjKA",
-            "externalSessionId": "102w2-9j8NERh2wzVNHArMjKA"
+            "rootSessionId": "102ioKCnnM1SdewCzzFAoCHHg",
+            "externalSessionId": "102ioKCnnM1SdewCzzFAoCHHg"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6112,7 +6932,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-30T05:09:48.966Z",
+          "published": "2026-12-31T05:07:54.268Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6120,7 +6940,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "329434ee0f75ed69a2e534c39e731f52",
+            "id": "bab1d8c31ef206eeb444c9c24d15e4a8",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000014",
@@ -6166,8 +6986,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102DCcVvdMOQtilqOo2yAXLiA",
-            "externalSessionId": "102DCcVvdMOQtilqOo2yAXLiA"
+            "rootSessionId": "102YZ9bl4eQTKSH4ZDOl0s3mg",
+            "externalSessionId": "102YZ9bl4eQTKSH4ZDOl0s3mg"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6175,7 +6995,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-30T05:09:47.211Z",
+          "published": "2026-12-31T05:07:53.086Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6183,7 +7003,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "2e581c5ac42697a91441aae83ea1f3a7",
+            "id": "e6dfc1e5ce267899c66b1d9bd65dd354",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000015",
@@ -6229,8 +7049,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102nEmXX-k_QwGKx2LIovH_oQ",
-            "externalSessionId": "102nEmXX-k_QwGKx2LIovH_oQ"
+            "rootSessionId": "102Y85NxaOnSOqzWjTnaE5i7A",
+            "externalSessionId": "102Y85NxaOnSOqzWjTnaE5i7A"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6238,7 +7058,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-29T05:08:50.823Z",
+          "published": "2026-12-30T05:08:43.246Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6246,7 +7066,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "f83076cdf0af28730ac1045d64fb78c8",
+            "id": "98de778ee4eb0c16975fe3b539b6307d",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000016",
@@ -6292,8 +7112,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102XQATwZERTmCIK28_C5Fs7Q",
-            "externalSessionId": "102XQATwZERTmCIK28_C5Fs7Q"
+            "rootSessionId": "102mbqo7rJaRay_t6vFHNjSmg",
+            "externalSessionId": "102mbqo7rJaRay_t6vFHNjSmg"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6301,7 +7121,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-29T05:08:50.058Z",
+          "published": "2026-12-30T05:08:42.740Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6309,7 +7129,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "01cbf97305af0bc6392acde6dea1c992",
+            "id": "272228320800556676238c025faf0967",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000017",
@@ -6355,8 +7175,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102wll_rdnmQJ2rJRIPxyXh9w",
-            "externalSessionId": "102wll_rdnmQJ2rJRIPxyXh9w"
+            "rootSessionId": "102XgUjvdF6RxujUjT5TCqcmw",
+            "externalSessionId": "102XgUjvdF6RxujUjT5TCqcmw"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6364,7 +7184,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-29T05:08:48.781Z",
+          "published": "2026-12-30T05:08:41.807Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6372,7 +7192,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "2cb13142374911f04db03ea6c8e3f373",
+            "id": "5e5f5e9aaeee9f18ceadbd9c54f5478d",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000018",
@@ -6418,8 +7238,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102xJD3ypyRSx-vhIizrArnrA",
-            "externalSessionId": "102xJD3ypyRSx-vhIizrArnrA"
+            "rootSessionId": "102mVSJTIHST3qOPITuZip_YQ",
+            "externalSessionId": "102mVSJTIHST3qOPITuZip_YQ"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6427,7 +7247,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-29T05:08:47.993Z",
+          "published": "2026-12-30T05:08:41.316Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6435,7 +7255,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "3825fd8b7b11f212c078b2b5ebb20ed7",
+            "id": "5a55e31c29ef40c0898bb43593b356c9",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000019",
@@ -6481,8 +7301,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102qU7btO3dQZ-oWdsXquntsg",
-            "externalSessionId": "102qU7btO3dQZ-oWdsXquntsg"
+            "rootSessionId": "102dBBhfPLcRDyKhKBljgNQLg",
+            "externalSessionId": "102dBBhfPLcRDyKhKBljgNQLg"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6490,7 +7310,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-29T05:08:46.539Z",
+          "published": "2026-12-30T05:08:40.428Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6498,7 +7318,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "7ceb96341569c772098aae15b5c34e41",
+            "id": "504411aaa083ea290f53a0c606b3b12b",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000020",
@@ -6544,8 +7364,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "1025E4zzY59Sg6c12U15_f_uw",
-            "externalSessionId": "1025E4zzY59Sg6c12U15_f_uw"
+            "rootSessionId": "102zl4OqLVtStW7lKMkCmGRPg",
+            "externalSessionId": "102zl4OqLVtStW7lKMkCmGRPg"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6553,7 +7373,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-28T05:08:11.310Z",
+          "published": "2026-12-29T23:49:44.190Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6561,7 +7381,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "8e1f8eebae1a82db9854d937c09c8a25",
+            "id": "6530d1e0766ee269be3486eb332a49b4",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000021",
@@ -6607,8 +7427,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102Z_0gyCw-TUqCPytKkE7HSA",
-            "externalSessionId": "102Z_0gyCw-TUqCPytKkE7HSA"
+            "rootSessionId": "102BBGfRMtkR7aGStv3QNNW5A",
+            "externalSessionId": "102BBGfRMtkR7aGStv3QNNW5A"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6616,7 +7436,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-28T05:08:10.750Z",
+          "published": "2026-12-29T23:49:43.361Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6624,7 +7444,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "0f942fbbf49058c0386c62cdc67f490e",
+            "id": "a43ba217ad4e44176d1a6842be4e24ba",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000022",
@@ -6670,8 +7490,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102V-m4jqYUSDuXFEbJaUdwBg",
-            "externalSessionId": "102V-m4jqYUSDuXFEbJaUdwBg"
+            "rootSessionId": "102OUnSLgh8RfWaVbCMUgfNgQ",
+            "externalSessionId": "102OUnSLgh8RfWaVbCMUgfNgQ"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6679,7 +7499,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-28T05:08:09.700Z",
+          "published": "2026-12-29T23:49:41.917Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6687,7 +7507,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "4b11880f4dc27d6a5f0850fedda46954",
+            "id": "c19ebf8cb095878e514ea743ab04fc07",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000023",
@@ -6733,8 +7553,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102neP9wlCRRtS5H0RObcAE6w",
-            "externalSessionId": "102neP9wlCRRtS5H0RObcAE6w"
+            "rootSessionId": "102Vi4PhW4tRAKpHxnIzuANcA",
+            "externalSessionId": "102Vi4PhW4tRAKpHxnIzuANcA"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6742,7 +7562,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-28T05:08:09.123Z",
+          "published": "2026-12-29T23:49:41.052Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6750,7 +7570,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "9049aa1dbffd9b80ecdb59df2bf9dc38",
+            "id": "fd5cef915d4ee52d928884bc02ee124b",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000024",
@@ -6796,8 +7616,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102eqh5iZ-OS6GqkMmyYFFWng",
-            "externalSessionId": "102eqh5iZ-OS6GqkMmyYFFWng"
+            "rootSessionId": "102nZ_LDnBxTne_m0s6Z6F1UQ",
+            "externalSessionId": "102nZ_LDnBxTne_m0s6Z6F1UQ"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6805,7 +7625,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-28T05:08:08.134Z",
+          "published": "2026-12-29T23:49:39.714Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6813,7 +7633,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "b58c6e3e9a564e4438dc3f7ee71d121b",
+            "id": "e2009469d2a24c56dc53bebee0c1a6d6",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000025",
@@ -6859,8 +7679,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "1026zlMYBt1QoCSqzBr3OEt4w",
-            "externalSessionId": "1026zlMYBt1QoCSqzBr3OEt4w"
+            "rootSessionId": "1023EoaMXRmRJ2sW1b0xuuw6g",
+            "externalSessionId": "1023EoaMXRmRJ2sW1b0xuuw6g"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6868,7 +7688,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-27T05:08:27.180Z",
+          "published": "2026-12-29T23:32:54.997Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6876,7 +7696,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "76124754c3a968049cd69af73500413d",
+            "id": "3017733249221bdb45576b5495206b8d",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000026",
@@ -6922,8 +7742,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102YqUl4NdiSg-Us1LWelRypg",
-            "externalSessionId": "102YqUl4NdiSg-Us1LWelRypg"
+            "rootSessionId": "102TOAKhRF-Q9ym7L2vpw3O4g",
+            "externalSessionId": "102TOAKhRF-Q9ym7L2vpw3O4g"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6931,7 +7751,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-27T05:08:26.701Z",
+          "published": "2026-12-29T23:32:54.468Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -6939,7 +7759,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "113cdcafac5ca2f6c57c716bbf4b7db7",
+            "id": "1c98a1f3e4b66c6d86b46ee377f1cff1",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000027",
@@ -6985,8 +7805,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102IySGK5XWSXeJLdZMll3oqA",
-            "externalSessionId": "102IySGK5XWSXeJLdZMll3oqA"
+            "rootSessionId": "102Jd5uzAYtSVSEaivWraxjzA",
+            "externalSessionId": "102Jd5uzAYtSVSEaivWraxjzA"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -6994,7 +7814,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-27T05:08:25.641Z",
+          "published": "2026-12-29T23:32:53.416Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -7002,7 +7822,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "11ced3e8bf42611186d0b1b980b81076",
+            "id": "6169f77eb69ac2ab4b4563b2d3aa466d",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000028",
@@ -7048,8 +7868,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102DcaRyQPBSFiFFYGYtAUw6Q",
-            "externalSessionId": "102DcaRyQPBSFiFFYGYtAUw6Q"
+            "rootSessionId": "102jw9DaqjLQs6ObQXNzJZcdw",
+            "externalSessionId": "102jw9DaqjLQs6ObQXNzJZcdw"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -7057,7 +7877,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-27T05:08:25.059Z",
+          "published": "2026-12-29T23:32:52.860Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -7065,7 +7885,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "48ee73c5241c55332f5dda1513e02e85",
+            "id": "fbe0d2c2a404e24e11ebb206dc0bf3e5",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000029",
@@ -7111,8 +7931,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102neNYE5xURUiHYbwbO6X46w",
-            "externalSessionId": "102neNYE5xURUiHYbwbO6X46w"
+            "rootSessionId": "102SUZO-SvMT4i7dmgDn4H2XQ",
+            "externalSessionId": "102SUZO-SvMT4i7dmgDn4H2XQ"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -7120,7 +7940,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-27T05:08:23.949Z",
+          "published": "2026-12-29T23:32:51.965Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -7128,7 +7948,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "f67dcc6378558e0d8de7d6211b554552",
+            "id": "b15290959e7701b272b352d5825291fc",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000030",
@@ -7174,8 +7994,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102vvHihvJiRBSg92bq55QzQA",
-            "externalSessionId": "102vvHihvJiRBSg92bq55QzQA"
+            "rootSessionId": "102xwY3LyrHS2uPwDcGUj535w",
+            "externalSessionId": "102xwY3LyrHS2uPwDcGUj535w"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -7183,7 +8003,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-26T05:10:12.442Z",
+          "published": "2026-12-29T05:12:32.507Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -7191,7 +8011,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "d593cbd609aa6b30b7227435f2060098",
+            "id": "dcfd1b0a5a1b37de8672115b73bd0b14",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000031",
@@ -7237,8 +8057,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102lw0u3gmQSg2DmWU4CD1Adg",
-            "externalSessionId": "102lw0u3gmQSg2DmWU4CD1Adg"
+            "rootSessionId": "102oBwsNWa0Rge4RfZ9FrGMAQ",
+            "externalSessionId": "102oBwsNWa0Rge4RfZ9FrGMAQ"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -7246,7 +8066,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-26T05:10:10.824Z",
+          "published": "2026-12-29T05:12:31.612Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -7254,7 +8074,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "729733ef8e0aa875389d70c5afc6f20b",
+            "id": "31add39621b78b2b3222f2ab95334de4",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000032",
@@ -7300,8 +8120,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "1024eWkWwx9R2ukr3W46lHH-A",
-            "externalSessionId": "1024eWkWwx9R2ukr3W46lHH-A"
+            "rootSessionId": "102yqNu0V30Sgirr553qWr_8w",
+            "externalSessionId": "102yqNu0V30Sgirr553qWr_8w"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -7309,7 +8129,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-26T05:10:08.363Z",
+          "published": "2026-12-29T05:12:29.831Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -7317,7 +8137,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "7d37019b3a53dc44dfcf339bdf1c7908",
+            "id": "faff604b9447662057e6cc342d4c9dcf",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000033",
@@ -7363,8 +8183,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "1029jXTv0igRaupINJdLnpgBg",
-            "externalSessionId": "1029jXTv0igRaupINJdLnpgBg"
+            "rootSessionId": "102gZ83V4Q0TpCYXqWoaarKsQ",
+            "externalSessionId": "102gZ83V4Q0TpCYXqWoaarKsQ"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -7372,7 +8192,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-26T05:10:06.710Z",
+          "published": "2026-12-29T05:12:28.846Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -7380,7 +8200,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "13b46a92e974bf07d774dc36d4918364",
+            "id": "730e61ed9a426646512faf177934cb0b",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000034",
@@ -7426,8 +8246,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102D_tW0AojSR2DlMvnux9u0w",
-            "externalSessionId": "102D_tW0AojSR2DlMvnux9u0w"
+            "rootSessionId": "1026fQPnHtKT7-K2wWVJrul0Q",
+            "externalSessionId": "1026fQPnHtKT7-K2wWVJrul0Q"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -7435,7 +8255,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-26T05:10:04.038Z",
+          "published": "2026-12-29T05:12:27.228Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -7443,7 +8263,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "c5bdb05a71f52101797c7811cb6cc42b",
+            "id": "4c5d76cf7bca49ff7e4e8f430e157b6a",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000035",
@@ -7489,8 +8309,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102bWS5256uQP6MMPcGwVYmXQ",
-            "externalSessionId": "102bWS5256uQP6MMPcGwVYmXQ"
+            "rootSessionId": "102TLWoXSXYSnedLiwjLp5-tg",
+            "externalSessionId": "102TLWoXSXYSnedLiwjLp5-tg"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -7498,7 +8318,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-25T05:09:22.082Z",
+          "published": "2026-12-28T05:09:34.391Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -7506,7 +8326,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "86815421103b4f580f119ea9116ebffe",
+            "id": "2fcac5d00bd8a23e9c26d93e0bcba9a0",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000036",
@@ -7552,8 +8372,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102GbwkOh5GQr-rMwQsuOvZ1g",
-            "externalSessionId": "102GbwkOh5GQr-rMwQsuOvZ1g"
+            "rootSessionId": "102SIN3YsQdSvSPTn9OEcji0g",
+            "externalSessionId": "102SIN3YsQdSvSPTn9OEcji0g"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -7561,7 +8381,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-25T05:09:21.074Z",
+          "published": "2026-12-28T05:09:33.899Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -7569,7 +8389,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "9c527110333accf04b1fda296aadd9d9",
+            "id": "aab63d0312f99e7169f3e8ae90e181d5",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000037",
@@ -7615,8 +8435,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102HW8-HhcNRk6QpJciCdG0jA",
-            "externalSessionId": "102HW8-HhcNRk6QpJciCdG0jA"
+            "rootSessionId": "10281bmcairR4CWAkGp8vQObg",
+            "externalSessionId": "10281bmcairR4CWAkGp8vQObg"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -7624,7 +8444,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-25T05:09:19.655Z",
+          "published": "2026-12-28T05:09:33.106Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -7632,7 +8452,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "8267c05d13b96c4dfa863de7ff2fb308",
+            "id": "bda6cc3cc47bb18ac4756bbb729ac4e9",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000038",
@@ -7678,8 +8498,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "102lCPtxahMTMqoIXaNm4sMRw",
-            "externalSessionId": "102lCPtxahMTMqoIXaNm4sMRw"
+            "rootSessionId": "102jxH0edeWRUKhB4kzZQ57EA",
+            "externalSessionId": "102jxH0edeWRUKhB4kzZQ57EA"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -7687,7 +8507,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-25T05:09:18.682Z",
+          "published": "2026-12-28T05:09:32.551Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -7695,7 +8515,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "a35c6ee22536d8aeaec4a40721706343",
+            "id": "2048135dace797c637634014e4440cf1",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000039",
@@ -7741,8 +8561,8 @@
             "issuer": null,
             "interface": null,
             "authenticationStep": 0,
-            "rootSessionId": "1020cfpOA5MTb-vvtFP-CLCDA",
-            "externalSessionId": "1020cfpOA5MTb-vvtFP-CLCDA"
+            "rootSessionId": "102kEoGVlmSR7iKnDr7Q6WFUg",
+            "externalSessionId": "102kEoGVlmSR7iKnDr7Q6WFUg"
           },
           "displayMessage": "User login to Okta",
           "eventType": "user.session.start",
@@ -7750,7 +8570,7 @@
             "result": "SUCCESS",
             "reason": null
           },
-          "published": "2026-11-25T05:09:17.006Z",
+          "published": "2026-12-28T05:09:31.576Z",
           "securityContext": null,
           "severity": "INFO",
           "debugContext": null,
@@ -7758,7 +8578,7 @@
           "legacyEventType": "core.user_auth.login_success",
           "transaction": {
             "type": "WEB",
-            "id": "96ccd89110010b141c115ee492306fd0",
+            "id": "e23f143a9e260a6bc1869ccc3d337234",
             "detail": {}
           },
           "uuid": "00000000-0000-4000-8000-000000000040",
@@ -7767,6 +8587,636 @@
             "ipChain": [
               {
                 "ip": "192.0.2.8",
+                "geographicalContext": null,
+                "version": "V4",
+                "source": null,
+                "ipDetails": null
+              }
+            ]
+          },
+          "target": null
+        },
+        {
+          "actor": {
+            "id": "00u18wckvq67CD06I698",
+            "type": "User",
+            "alternateId": "user4@example.com",
+            "displayName": "Sandbox User Email",
+            "detailEntry": null
+          },
+          "client": {
+            "userAgent": {
+              "rawUserAgent": "example-agent/1.0",
+              "os": "Unknown",
+              "browser": "UNKNOWN"
+            },
+            "zone": "null",
+            "device": "Unknown",
+            "id": null,
+            "ipAddress": "192.0.2.9",
+            "geographicalContext": null
+          },
+          "device": null,
+          "authenticationContext": {
+            "authenticationProvider": null,
+            "credentialProvider": null,
+            "credentialType": null,
+            "issuer": null,
+            "interface": null,
+            "authenticationStep": 0,
+            "rootSessionId": "102L73W2EWmRmiM7ntHuRKr-A",
+            "externalSessionId": "102L73W2EWmRmiM7ntHuRKr-A"
+          },
+          "displayMessage": "User login to Okta",
+          "eventType": "user.session.start",
+          "outcome": {
+            "result": "SUCCESS",
+            "reason": null
+          },
+          "published": "2026-12-27T05:08:26.753Z",
+          "securityContext": null,
+          "severity": "INFO",
+          "debugContext": null,
+          "gatewayContext": null,
+          "legacyEventType": "core.user_auth.login_success",
+          "transaction": {
+            "type": "WEB",
+            "id": "957d9726544af9765ec7a28f062095d1",
+            "detail": {}
+          },
+          "uuid": "00000000-0000-4000-8000-000000000041",
+          "version": "0",
+          "request": {
+            "ipChain": [
+              {
+                "ip": "192.0.2.9",
+                "geographicalContext": null,
+                "version": "V4",
+                "source": null,
+                "ipDetails": null
+              }
+            ]
+          },
+          "target": null
+        },
+        {
+          "actor": {
+            "id": "00u18wd673qOR6jwm698",
+            "type": "User",
+            "alternateId": "user7@example.com",
+            "displayName": "Sandbox User OTP",
+            "detailEntry": null
+          },
+          "client": {
+            "userAgent": {
+              "rawUserAgent": "example-agent/1.0",
+              "os": "Unknown",
+              "browser": "UNKNOWN"
+            },
+            "zone": "null",
+            "device": "Unknown",
+            "id": null,
+            "ipAddress": "192.0.2.9",
+            "geographicalContext": null
+          },
+          "device": null,
+          "authenticationContext": {
+            "authenticationProvider": null,
+            "credentialProvider": null,
+            "credentialType": null,
+            "issuer": null,
+            "interface": null,
+            "authenticationStep": 0,
+            "rootSessionId": "102Ccif-kGGSeSn3Tgt8ZRg6A",
+            "externalSessionId": "102Ccif-kGGSeSn3Tgt8ZRg6A"
+          },
+          "displayMessage": "User login to Okta",
+          "eventType": "user.session.start",
+          "outcome": {
+            "result": "SUCCESS",
+            "reason": null
+          },
+          "published": "2026-12-27T05:08:25.855Z",
+          "securityContext": null,
+          "severity": "INFO",
+          "debugContext": null,
+          "gatewayContext": null,
+          "legacyEventType": "core.user_auth.login_success",
+          "transaction": {
+            "type": "WEB",
+            "id": "d091ff8b209a8010a0e8a705f7966bf6",
+            "detail": {}
+          },
+          "uuid": "00000000-0000-4000-8000-000000000042",
+          "version": "0",
+          "request": {
+            "ipChain": [
+              {
+                "ip": "192.0.2.9",
+                "geographicalContext": null,
+                "version": "V4",
+                "source": null,
+                "ipDetails": null
+              }
+            ]
+          },
+          "target": null
+        },
+        {
+          "actor": {
+            "id": "00u18wcnz24ZhuMuW698",
+            "type": "User",
+            "alternateId": "user6@example.com",
+            "displayName": "Sandbox User TOTP",
+            "detailEntry": null
+          },
+          "client": {
+            "userAgent": {
+              "rawUserAgent": "example-agent/1.0",
+              "os": "Unknown",
+              "browser": "UNKNOWN"
+            },
+            "zone": "null",
+            "device": "Unknown",
+            "id": null,
+            "ipAddress": "192.0.2.9",
+            "geographicalContext": null
+          },
+          "device": null,
+          "authenticationContext": {
+            "authenticationProvider": null,
+            "credentialProvider": null,
+            "credentialType": null,
+            "issuer": null,
+            "interface": null,
+            "authenticationStep": 0,
+            "rootSessionId": "102ehb7c0CfT_mZo_tluxigCA",
+            "externalSessionId": "102ehb7c0CfT_mZo_tluxigCA"
+          },
+          "displayMessage": "User login to Okta",
+          "eventType": "user.session.start",
+          "outcome": {
+            "result": "SUCCESS",
+            "reason": null
+          },
+          "published": "2026-12-27T05:08:24.550Z",
+          "securityContext": null,
+          "severity": "INFO",
+          "debugContext": null,
+          "gatewayContext": null,
+          "legacyEventType": "core.user_auth.login_success",
+          "transaction": {
+            "type": "WEB",
+            "id": "b232be9b9e799eadfb1eab8a0ca1611f",
+            "detail": {}
+          },
+          "uuid": "00000000-0000-4000-8000-000000000043",
+          "version": "0",
+          "request": {
+            "ipChain": [
+              {
+                "ip": "192.0.2.9",
+                "geographicalContext": null,
+                "version": "V4",
+                "source": null,
+                "ipDetails": null
+              }
+            ]
+          },
+          "target": null
+        },
+        {
+          "actor": {
+            "id": "00u18wcnxhshCZx9l698",
+            "type": "User",
+            "alternateId": "user5@example.com",
+            "displayName": "Sandbox Admin Read-Only",
+            "detailEntry": null
+          },
+          "client": {
+            "userAgent": {
+              "rawUserAgent": "example-agent/1.0",
+              "os": "Unknown",
+              "browser": "UNKNOWN"
+            },
+            "zone": "null",
+            "device": "Unknown",
+            "id": null,
+            "ipAddress": "192.0.2.9",
+            "geographicalContext": null
+          },
+          "device": null,
+          "authenticationContext": {
+            "authenticationProvider": null,
+            "credentialProvider": null,
+            "credentialType": null,
+            "issuer": null,
+            "interface": null,
+            "authenticationStep": 0,
+            "rootSessionId": "102tqDDWfZMQx-IvE-yY30SIw",
+            "externalSessionId": "102tqDDWfZMQx-IvE-yY30SIw"
+          },
+          "displayMessage": "User login to Okta",
+          "eventType": "user.session.start",
+          "outcome": {
+            "result": "SUCCESS",
+            "reason": null
+          },
+          "published": "2026-12-27T05:08:23.632Z",
+          "securityContext": null,
+          "severity": "INFO",
+          "debugContext": null,
+          "gatewayContext": null,
+          "legacyEventType": "core.user_auth.login_success",
+          "transaction": {
+            "type": "WEB",
+            "id": "6541069c542a761209cfcd576566a57b",
+            "detail": {}
+          },
+          "uuid": "00000000-0000-4000-8000-000000000044",
+          "version": "0",
+          "request": {
+            "ipChain": [
+              {
+                "ip": "192.0.2.9",
+                "geographicalContext": null,
+                "version": "V4",
+                "source": null,
+                "ipDetails": null
+              }
+            ]
+          },
+          "target": null
+        },
+        {
+          "actor": {
+            "id": "00u18wcj4bv7hRzcw698",
+            "type": "User",
+            "alternateId": "user3@example.com",
+            "displayName": "Sandbox Admin TOTP",
+            "detailEntry": null
+          },
+          "client": {
+            "userAgent": {
+              "rawUserAgent": "example-agent/1.0",
+              "os": "Unknown",
+              "browser": "UNKNOWN"
+            },
+            "zone": "null",
+            "device": "Unknown",
+            "id": null,
+            "ipAddress": "192.0.2.9",
+            "geographicalContext": null
+          },
+          "device": null,
+          "authenticationContext": {
+            "authenticationProvider": null,
+            "credentialProvider": null,
+            "credentialType": null,
+            "issuer": null,
+            "interface": null,
+            "authenticationStep": 0,
+            "rootSessionId": "102XnRRaE23TmGxIJ98UbwcxQ",
+            "externalSessionId": "102XnRRaE23TmGxIJ98UbwcxQ"
+          },
+          "displayMessage": "User login to Okta",
+          "eventType": "user.session.start",
+          "outcome": {
+            "result": "SUCCESS",
+            "reason": null
+          },
+          "published": "2026-12-27T05:08:21.942Z",
+          "securityContext": null,
+          "severity": "INFO",
+          "debugContext": null,
+          "gatewayContext": null,
+          "legacyEventType": "core.user_auth.login_success",
+          "transaction": {
+            "type": "WEB",
+            "id": "efdad5cd53779efb72faf0a0580267f8",
+            "detail": {}
+          },
+          "uuid": "00000000-0000-4000-8000-000000000045",
+          "version": "0",
+          "request": {
+            "ipChain": [
+              {
+                "ip": "192.0.2.9",
+                "geographicalContext": null,
+                "version": "V4",
+                "source": null,
+                "ipDetails": null
+              }
+            ]
+          },
+          "target": null
+        },
+        {
+          "actor": {
+            "id": "00u18wckvq67CD06I698",
+            "type": "User",
+            "alternateId": "user4@example.com",
+            "displayName": "Sandbox User Email",
+            "detailEntry": null
+          },
+          "client": {
+            "userAgent": {
+              "rawUserAgent": "example-agent/1.0",
+              "os": "Unknown",
+              "browser": "UNKNOWN"
+            },
+            "zone": "null",
+            "device": "Unknown",
+            "id": null,
+            "ipAddress": "192.0.2.10",
+            "geographicalContext": null
+          },
+          "device": null,
+          "authenticationContext": {
+            "authenticationProvider": null,
+            "credentialProvider": null,
+            "credentialType": null,
+            "issuer": null,
+            "interface": null,
+            "authenticationStep": 0,
+            "rootSessionId": "102JPD0-gajTweGdIo7EhYacw",
+            "externalSessionId": "102JPD0-gajTweGdIo7EhYacw"
+          },
+          "displayMessage": "User login to Okta",
+          "eventType": "user.session.start",
+          "outcome": {
+            "result": "SUCCESS",
+            "reason": null
+          },
+          "published": "2026-12-26T05:08:17.426Z",
+          "securityContext": null,
+          "severity": "INFO",
+          "debugContext": null,
+          "gatewayContext": null,
+          "legacyEventType": "core.user_auth.login_success",
+          "transaction": {
+            "type": "WEB",
+            "id": "d3fad9b28af81eb843bd1b8bfa1d8ba9",
+            "detail": {}
+          },
+          "uuid": "00000000-0000-4000-8000-000000000046",
+          "version": "0",
+          "request": {
+            "ipChain": [
+              {
+                "ip": "192.0.2.10",
+                "geographicalContext": null,
+                "version": "V4",
+                "source": null,
+                "ipDetails": null
+              }
+            ]
+          },
+          "target": null
+        },
+        {
+          "actor": {
+            "id": "00u18wd673qOR6jwm698",
+            "type": "User",
+            "alternateId": "user7@example.com",
+            "displayName": "Sandbox User OTP",
+            "detailEntry": null
+          },
+          "client": {
+            "userAgent": {
+              "rawUserAgent": "example-agent/1.0",
+              "os": "Unknown",
+              "browser": "UNKNOWN"
+            },
+            "zone": "null",
+            "device": "Unknown",
+            "id": null,
+            "ipAddress": "192.0.2.10",
+            "geographicalContext": null
+          },
+          "device": null,
+          "authenticationContext": {
+            "authenticationProvider": null,
+            "credentialProvider": null,
+            "credentialType": null,
+            "issuer": null,
+            "interface": null,
+            "authenticationStep": 0,
+            "rootSessionId": "102Bs9vKLaKTPiEMc1HsmKPyg",
+            "externalSessionId": "102Bs9vKLaKTPiEMc1HsmKPyg"
+          },
+          "displayMessage": "User login to Okta",
+          "eventType": "user.session.start",
+          "outcome": {
+            "result": "SUCCESS",
+            "reason": null
+          },
+          "published": "2026-12-26T05:08:16.660Z",
+          "securityContext": null,
+          "severity": "INFO",
+          "debugContext": null,
+          "gatewayContext": null,
+          "legacyEventType": "core.user_auth.login_success",
+          "transaction": {
+            "type": "WEB",
+            "id": "e58a1242e06c4a7c9acf290f2dfd2a94",
+            "detail": {}
+          },
+          "uuid": "00000000-0000-4000-8000-000000000047",
+          "version": "0",
+          "request": {
+            "ipChain": [
+              {
+                "ip": "192.0.2.10",
+                "geographicalContext": null,
+                "version": "V4",
+                "source": null,
+                "ipDetails": null
+              }
+            ]
+          },
+          "target": null
+        },
+        {
+          "actor": {
+            "id": "00u18wcnz24ZhuMuW698",
+            "type": "User",
+            "alternateId": "user6@example.com",
+            "displayName": "Sandbox User TOTP",
+            "detailEntry": null
+          },
+          "client": {
+            "userAgent": {
+              "rawUserAgent": "example-agent/1.0",
+              "os": "Unknown",
+              "browser": "UNKNOWN"
+            },
+            "zone": "null",
+            "device": "Unknown",
+            "id": null,
+            "ipAddress": "192.0.2.10",
+            "geographicalContext": null
+          },
+          "device": null,
+          "authenticationContext": {
+            "authenticationProvider": null,
+            "credentialProvider": null,
+            "credentialType": null,
+            "issuer": null,
+            "interface": null,
+            "authenticationStep": 0,
+            "rootSessionId": "102YLBOBmvQQcmNWOyUoqvd9w",
+            "externalSessionId": "102YLBOBmvQQcmNWOyUoqvd9w"
+          },
+          "displayMessage": "User login to Okta",
+          "eventType": "user.session.start",
+          "outcome": {
+            "result": "SUCCESS",
+            "reason": null
+          },
+          "published": "2026-12-26T05:08:15.371Z",
+          "securityContext": null,
+          "severity": "INFO",
+          "debugContext": null,
+          "gatewayContext": null,
+          "legacyEventType": "core.user_auth.login_success",
+          "transaction": {
+            "type": "WEB",
+            "id": "79a377c08fa3957128b7561a9fe7d833",
+            "detail": {}
+          },
+          "uuid": "00000000-0000-4000-8000-000000000048",
+          "version": "0",
+          "request": {
+            "ipChain": [
+              {
+                "ip": "192.0.2.10",
+                "geographicalContext": null,
+                "version": "V4",
+                "source": null,
+                "ipDetails": null
+              }
+            ]
+          },
+          "target": null
+        },
+        {
+          "actor": {
+            "id": "00u18wcnxhshCZx9l698",
+            "type": "User",
+            "alternateId": "user5@example.com",
+            "displayName": "Sandbox Admin Read-Only",
+            "detailEntry": null
+          },
+          "client": {
+            "userAgent": {
+              "rawUserAgent": "example-agent/1.0",
+              "os": "Unknown",
+              "browser": "UNKNOWN"
+            },
+            "zone": "null",
+            "device": "Unknown",
+            "id": null,
+            "ipAddress": "192.0.2.10",
+            "geographicalContext": null
+          },
+          "device": null,
+          "authenticationContext": {
+            "authenticationProvider": null,
+            "credentialProvider": null,
+            "credentialType": null,
+            "issuer": null,
+            "interface": null,
+            "authenticationStep": 0,
+            "rootSessionId": "102tqe5RDADQZyNkeXRs4kmOw",
+            "externalSessionId": "102tqe5RDADQZyNkeXRs4kmOw"
+          },
+          "displayMessage": "User login to Okta",
+          "eventType": "user.session.start",
+          "outcome": {
+            "result": "SUCCESS",
+            "reason": null
+          },
+          "published": "2026-12-26T05:08:14.634Z",
+          "securityContext": null,
+          "severity": "INFO",
+          "debugContext": null,
+          "gatewayContext": null,
+          "legacyEventType": "core.user_auth.login_success",
+          "transaction": {
+            "type": "WEB",
+            "id": "8f7ae134ec3efdc952890f41c12f4509",
+            "detail": {}
+          },
+          "uuid": "00000000-0000-4000-8000-000000000049",
+          "version": "0",
+          "request": {
+            "ipChain": [
+              {
+                "ip": "192.0.2.10",
+                "geographicalContext": null,
+                "version": "V4",
+                "source": null,
+                "ipDetails": null
+              }
+            ]
+          },
+          "target": null
+        },
+        {
+          "actor": {
+            "id": "00u18wcj4bv7hRzcw698",
+            "type": "User",
+            "alternateId": "user3@example.com",
+            "displayName": "Sandbox Admin TOTP",
+            "detailEntry": null
+          },
+          "client": {
+            "userAgent": {
+              "rawUserAgent": "example-agent/1.0",
+              "os": "Unknown",
+              "browser": "UNKNOWN"
+            },
+            "zone": "null",
+            "device": "Unknown",
+            "id": null,
+            "ipAddress": "192.0.2.10",
+            "geographicalContext": null
+          },
+          "device": null,
+          "authenticationContext": {
+            "authenticationProvider": null,
+            "credentialProvider": null,
+            "credentialType": null,
+            "issuer": null,
+            "interface": null,
+            "authenticationStep": 0,
+            "rootSessionId": "102_1N0T1CaQCeE309FushNkA",
+            "externalSessionId": "102_1N0T1CaQCeE309FushNkA"
+          },
+          "displayMessage": "User login to Okta",
+          "eventType": "user.session.start",
+          "outcome": {
+            "result": "SUCCESS",
+            "reason": null
+          },
+          "published": "2026-12-26T05:08:13.279Z",
+          "securityContext": null,
+          "severity": "INFO",
+          "debugContext": null,
+          "gatewayContext": null,
+          "legacyEventType": "core.user_auth.login_success",
+          "transaction": {
+            "type": "WEB",
+            "id": "8ba224b2cc26d2ab9f5f03aac887e39a",
+            "detail": {}
+          },
+          "uuid": "00000000-0000-4000-8000-000000000050",
+          "version": "0",
+          "request": {
+            "ipChain": [
+              {
+                "ip": "192.0.2.10",
                 "geographicalContext": null,
                 "version": "V4",
                 "source": null,
@@ -7794,7 +9244,7 @@
           "482"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": {
@@ -7859,7 +9309,7 @@
           "481"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -8118,7 +9568,7 @@
           "480"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
@@ -8191,7 +9641,7 @@
           "479"
         ],
         "X-Rate-Limit-Reset": [
-          "1796106561"
+          "1798784407"
         ]
       },
       "body": [
